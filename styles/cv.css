@@ -1,0 +1,513 @@
+
+/* ========================================
+   CV — PAGE
+======================================== */
+
+.cv-page {
+  min-height: 100vh;
+  padding: 35px 20px 60px;
+  background: #0a0a0a;
+  color: #f5f5f5;
+  font-family: 'Manrope', sans-serif;
+}
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.cv-navigation {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cv-back-link,
+.cv-print-button {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: .08em;
+  color: #929292;
+  text-decoration: none;
+}
+
+.cv-back-link:hover {
+  color: #fff;
+}
+
+.cv-print-button {
+  padding: 11px 15px;
+  border: 1px solid #454545;
+  background: transparent;
+  color: #f5f5f5;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease;
+}
+
+.cv-print-button:hover {
+  background: #f5f5f5;
+  color: #0a0a0a;
+}
+
+/* ========================================
+   DOCUMENT
+======================================== */
+
+.cv-document {
+  width: 100%;
+  max-width: 900px;
+  min-height: 1120px;
+  margin: 0 auto;
+  padding: 65px 70px;
+  background: #141414;
+  color: #f5f5f5;
+  border: 1px solid #292929;
+  box-shadow: 0 15px 60px rgba(0, 0, 0, .3);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.cv-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.cv-header-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.cv-header h1 {
+  margin: 0 0 5px;
+  color: #f5f5f5;
+  font-size: 38px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.cv-role {
+  margin: 0 0 7px;
+  color: #167447;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cv-role span {
+  margin: 0 5px;
+  color: #626262;
+}
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  color: #c0c0c0;
+  font-size: 12px;
+}
+
+.cv-location {
+  margin: 2px 0 0;
+  color: #929292;
+  font-size: 12px;
+}
+
+.cv-photo-wrapper {
+  width: 112px;
+  height: 145px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #191919;
+  border: 1px solid #292929;
+}
+
+.cv-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ========================================
+   SECTIONS
+======================================== */
+
+.cv-section {
+  margin-top: 20px;
+}
+
+.cv-section h2 {
+  margin: 0 0 8px;
+  padding-bottom: 5px;
+  border-bottom: 1.5px solid #167447;
+  color: #167447;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.cv-profile {
+  margin: 0;
+  color: #c0c0c0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+/* ========================================
+   ENTRIES
+======================================== */
+
+.cv-entry {
+  margin-bottom: 10px;
+}
+
+.cv-entry:last-child {
+  margin-bottom: 0;
+}
+
+.cv-entry-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 9px;
+  color: #b0b0b0;
+  font-size: 12px;
+}
+
+.cv-entry-heading strong {
+  color: #f5f5f5;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.cv-separator {
+  color: #626262;
+}
+
+.cv-entry-subheading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 12px;
+  margin-top: 1px;
+  color: #b0b0b0;
+  font-size: 12px;
+}
+
+.cv-entry-subheading strong {
+  color: #e5e5e5;
+  font-weight: 600;
+}
+
+.cv-date {
+  color: #929292;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.cv-italic {
+  margin: 2px 0 0;
+  color: #929292;
+  font-size: 11px;
+  font-style: italic;
+}
+
+/* ========================================
+   BULLETS
+======================================== */
+
+.cv-bullets {
+  margin: 3px 0 0;
+  padding-left: 17px;
+  color: #b0b0b0;
+  list-style-type: "–  ";
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+.cv-bullets li {
+  padding-left: 1px;
+  margin-bottom: 2px;
+}
+
+/* ========================================
+   SKILLS
+======================================== */
+
+.cv-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cv-skill-row {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  color: #b0b0b0;
+  font-size: 12px;
+}
+
+.cv-skill-row strong {
+  color: #f5f5f5;
+  font-weight: 700;
+}
+
+/* ========================================
+   ADDITIONAL EDUCATION
+======================================== */
+
+.cv-inline-items {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.cv-inline-items p {
+  margin: 0;
+  color: #929292;
+  font-size: 11.5px;
+}
+
+.cv-inline-items strong {
+  color: #f5f5f5;
+}
+
+/* ========================================
+   LANGUAGES
+======================================== */
+
+.cv-languages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+
+.cv-languages p {
+  margin: 0;
+  color: #b0b0b0;
+  font-size: 11px;
+}
+
+.cv-languages strong {
+  color: #f5f5f5;
+}
+
+.cv-language-separator {
+  color: #626262;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+
+  .cv-page {
+    padding: 20px 12px 35px;
+  }
+
+  .cv-navigation {
+    align-items: flex-start;
+  }
+
+  .cv-document {
+    min-height: auto;
+    padding: 35px 25px;
+  }
+
+  .cv-header {
+    gap: 15px;
+  }
+
+  .cv-header h1 {
+    font-size: clamp(25px, 7vw, 36px);
+  }
+
+  .cv-role {
+    font-size: 11px;
+  }
+
+  .cv-photo-wrapper {
+    width: 82px;
+    height: 108px;
+  }
+
+  .cv-contact {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 10px;
+  }
+
+  .cv-section {
+    margin-top: 22px;
+  }
+
+  .cv-section h2 {
+    font-size: 14px;
+  }
+
+  .cv-skill-row {
+    grid-template-columns: 105px minmax(0, 1fr);
+    gap: 8px;
+    font-size: 10px;
+  }
+
+  .cv-inline-items {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .cv-languages {
+    gap: 5px 8px;
+  }
+}
+
+@media (max-width: 390px) {
+
+  .cv-document {
+    padding: 28px 18px;
+  }
+
+  .cv-photo-wrapper {
+    width: 70px;
+    height: 95px;
+  }
+
+  .cv-header {
+    gap: 10px;
+  }
+
+  .cv-entry-heading,
+  .cv-entry-subheading {
+    font-size: 11px;
+  }
+}
+
+/* ========================================
+   PRINT / PDF — DARK A4
+======================================== */
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+
+  html,
+  body {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    padding: 0;
+    background: #0a0a0a !important;
+  }
+
+  .cv-page {
+    padding: 0;
+    background: #0a0a0a !important;
+  }
+
+  .cv-navigation {
+    display: none !important;
+  }
+
+  .cv-document {
+    width: 210mm;
+    max-width: none;
+    min-height: 297mm;
+    margin: 0;
+    padding: 15mm 19mm;
+    background: #141414 !important;
+    color: #f5f5f5 !important;
+    border: none;
+    box-shadow: none;
+    font-size: 10pt;
+  }
+
+  .cv-section,
+  .cv-entry {
+    break-inside: avoid;
+  }
+
+  .cv-section h2,
+  .cv-photo {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+
+/* ========================================
+   CV — LANGUAGE SWITCHER
+======================================== */
+
+.cv-navigation-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cv-language-switch {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: #626262;
+}
+
+.cv-language-button {
+  padding: 5px 2px;
+  border: none;
+  background: transparent;
+  color: #929292;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  transition: color .2s ease;
+}
+
+.cv-language-button:hover,
+.cv-language-button.active {
+  color: #167447;
+}
+
+.cv-language-button.active {
+  font-weight: 500;
+}
+
+@media (max-width: 500px) {
+  .cv-navigation-actions {
+    gap: 10px;
+  }
+
+  .cv-print-button {
+    padding: 9px 10px;
+    font-size: 8px;
+  }
+
+  .cv-language-switch {
+    gap: 5px;
+  }
+}

@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Eclipse — an independent exploration into local-first personal AI assistants, persistent memory and modular AI architecture.">
+
+    <title>Eclipse — Personal AI Assistant | Ericleiton Mendes</title>
+
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <link rel="stylesheet" href="../styles/timeline.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+    <link rel="stylesheet" href="../styles/case-study.css">
+</head>
+
+<body>
+
+    <main class="case-study eclipse-study page-shell">
+
+        <!-- ========================================
+             HERO
+        ========================================= -->
+
+        <section class="case-hero">
+
+            <a href="independent-projects.html" class="back-link">
+                ← BACK TO INDEPENDENT PROJECTS
+            </a>
+
+            <p class="eyebrow">INDEPENDENT PROJECT / 01</p>
+
+            <h1>Eclipse</h1>
+
+            <p class="case-subtitle">
+                A personal AI assistant built around the idea of local
+                intelligence, persistent memory and meaningful interaction.
+            </p>
+
+            <div class="case-meta">
+
+                <div>
+                    <span class="meta-label">PROJECT TYPE</span>
+                    <span>Independent Project</span>
+                </div>
+
+                <div>
+                    <span class="meta-label">STATUS</span>
+                    <span>Early-stage Prototype</span>
+                </div>
+
+                <div>
+                    <span class="meta-label">FOCUS</span>
+                    <span>Local AI · Modular Architecture</span>
+                </div>
+
+                <div>
+                    <span class="meta-label">TECHNOLOGIES</span>
+                    <span>Python · Ollama · Mistral</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             01 — THE IDEA
+        ========================================= -->
+
+        <section class="case-section">
+
+            <p class="eyebrow">01 / THE IDEA</p>
+
+            <div class="case-section-heading">
+                <h2>More than a chatbot.</h2>
+            </div>
+
+            <div class="case-text">
+
+                <p>
+                    Eclipse started with a simple question: what would it take
+                    to build a personal AI assistant that could become a
+                    consistent part of someone's digital environment?
+                </p>
+
+                <p>
+                    The goal was not simply to create another interface for
+                    an existing language model. I wanted to explore a more
+                    personal, context-aware assistant — one capable of
+                    remembering previous interactions, adapting to the user
+                    and gradually expanding its capabilities.
+                </p>
+
+                <p>
+                    This led to a local-first approach, prioritising the
+                    possibility of running intelligence on personal hardware
+                    rather than relying entirely on remote services.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             02 — THE MOTIVATION
+        ========================================= -->
+
+        <section class="case-section">
+
+            <p class="eyebrow">02 / THE MOTIVATION</p>
+
+            <div class="case-section-heading">
+                <h2>Intelligence closer to the user.</h2>
+            </div>
+
+            <div class="case-text">
+
+                <p>
+                    Most AI assistants are designed around isolated
+                    interactions. You ask a question, receive an answer,
+                    and move on.
+                </p>
+
+                <p>
+                    Eclipse explored a different direction: an assistant
+                    with continuity, a persistent memory system and an
+                    architecture that could eventually connect different
+                    tools and services.
+                </p>
+
+                <p>
+                    The broader vision was to create a local-based assistant
+                    that could understand context, support everyday tasks,
+                    interact with external tools and, eventually, connect
+                    with the user's surrounding environment.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             03 — SYSTEM DESIGN
+        ========================================= -->
+
+        <section class="case-section">
+
+            <p class="eyebrow">03 / SYSTEM DESIGN</p>
+
+            <div class="case-section-heading">
+                <h2>Built to evolve.</h2>
+            </div>
+
+            <div class="case-text">
+
+                <p>
+                    Rather than building everything into a single script,
+                    Eclipse was organised into independent modules.
+                    This made it easier to develop, test and expand
+                    individual capabilities without restructuring
+                    the entire system.
+                </p>
+
+            </div>
+
+            <div class="eclipse-architecture">
+
+                <p class="eyebrow">SYSTEM ARCHITECTURE</p>
+
+                <p>
+                    Architecture diagram coming soon.
+                </p>
+
+            </div>
+
+            <div class="case-text">
+
+                <p>
+                    The initial structure separated the language model
+                    interface, conversation memory, long-term context,
+                    request routing, logging and additional skills.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             04 — FIRST IMPLEMENTATION
+        ========================================= -->
+
+        <section class="case-section">
+
+            <p class="eyebrow">04 / FIRST IMPLEMENTATION</p>
+
+            <div class="case-section-heading">
+                <h2>From local model to assistant prototype.</h2>
+            </div>
+
+            <div class="case-text">
+
+                <p>
+                    The first implementation used Python with Ollama
+                    to run Mistral locally. A terminal-based interface
+                    provided the initial interaction layer, while the
+                    internal architecture gradually gained additional
+                    components.
+                </p>
+
+            </div>
+
+            <div class="eclipse-grid">
+
+                <article class="eclipse-card">
+
+                    <span class="card-index">01</span>
+
+                    <h3>Local Inference</h3>
+
+                    <p>
+                        Integrated Mistral through Ollama to run
+                        language model inference locally.
+                    </p>
+
+                </article>
+
+
+                <article class="eclipse-card">
+
+                    <span class="card-index">02</span>
+
+                    <h3>Persistent Memory</h3>
+
+                    <p>
+                        Added JSON-based conversation history and
+                        a separate long-term memory foundation.
+                    </p>
+
+                </article>
+
+
+                <article class="eclipse-card">
+
+                    <span class="card-index">03</span>
+
+                    <h3>Modular Routing</h3>
+
+                    <p>
+                        Introduced request routing to separate normal
+                        conversations from specific commands and tools.
+                    </p>
+
+                </article>
+
+
+                <article class="eclipse-card">
+
+                    <span class="card-index">04</span>
+
+                    <h3>Extensible Skills</h3>
+
+                    <p>
+                        Created an initial skills structure, including
+                        a web search capability.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             05 — FUTURE DIRECTION
+        ========================================= -->
+
+        <section class="case-section">
+
+            <p class="eyebrow">05 / FUTURE DIRECTION</p>
+
+            <div class="case-section-heading">
+                <h2>A foundation for something bigger.</h2>
+            </div>
+
+            <div class="case-text">
+
+                <p>
+                    The initial prototype was only a starting point.
+                    The broader direction for Eclipse involved exploring
+                    capabilities that could make a personal assistant
+                    more useful and context-aware.
+                </p>
+
+            </div>
+
+            <div class="tag-list">
+
+                <span class="tag">Multimodal Interaction</span>
+                <span class="tag">Voice Processing</span>
+                <span class="tag">Context Awareness</span>
+                <span class="tag">Long-term Memory</span>
+                <span class="tag">Tool Integration</span>
+                <span class="tag">Smart Environment</span>
+
+            </div>
+
+            <p class="section-note">
+                These remain areas of exploration rather than completed
+                features of the current prototype.
+            </p>
+
+        </section>
+
+
+        <!-- ========================================
+             06 — REFLECTION
+        ========================================= -->
+
+        <section class="case-section">
+
+            <p class="eyebrow">06 / REFLECTION</p>
+
+            <div class="case-section-heading">
+                <h2>Learning to build beyond the model.</h2>
+            </div>
+
+            <div class="case-text">
+
+                <p>
+                    Eclipse shifted my perspective on AI development.
+                    Building an assistant is not just about choosing
+                    a capable language model. It also requires thinking
+                    about memory, context, orchestration, modularity
+                    and the relationship between different system
+                    components.
+                </p>
+
+                <p>
+                    It became an opportunity to explore how these pieces
+                    can work together to create a more coherent and
+                    personalised experience.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             PROJECT LINKS
+        ========================================= -->
+
+        <section class="eclipse-footer">
+
+            <a href="https://github.com/scee/The-Eclipse-Project"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-cta">
+
+                VIEW SOURCE CODE ↗
+
+            </a>
+
+            <a href="independent-projects.html" class="back-link">
+
+                ← BACK TO INDEPENDENT PROJECTS
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/navigation.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+@media (max-width: 700px) {
+  .page-shell { width: min(100% - 36px, var(--content-width)); }
+  .site-header { height: 72px; }
+  .main-nav { gap: 16px; margin-right: 0; }
+  .main-nav a { font-size: 11px; }
+  .header-index { display: none; }
+  .hero { padding: 92px 0 66px; }
+  .hero h1 { font-size: clamp(48px, 13vw, 76px); }
+  .hero-bottom { align-items: start; flex-direction: column; margin-top: 34px; }
+  .hero-meta { margin-top: 65px; font-size: 8px; }
+  .roadmap-section { padding: 78px 0; }
+  .section-heading { align-items: start; flex-direction: column; margin-bottom: 42px; }
+  .timeline { margin-left: 7px; }
+  .timeline-item { grid-template-columns: 48px 1fr; gap: 8px; padding-bottom: 48px; }
+  .timeline-marker { padding-left: 17px; }
+  .timeline-topline { flex-direction: column; gap: 6px; }
+  .timeline-content > p { font-size: 12px; }
+  .tag-list { gap: 5px; }
+  .tag-list span { font-size: 7px; }
+  .about-section { padding: 78px 0; }
+  .about-grid { grid-template-columns: 1fr; gap: 28px; }
+  .site-footer { flex-wrap: wrap; padding: 24px 0; font-size: 8px; }
+  .project-grid { grid-template-columns: 1fr; }
+  .checkpoint-hero { padding: 72px 0 52px; }
+}
+@media (max-width: 390px) {
+  .main-nav { gap: 11px; }
+  .main-nav a { font-size: 10px; }
+  .hero-meta { gap: 16px; }
+}

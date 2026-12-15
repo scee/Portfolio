@@ -1,0 +1,191 @@
+
+/* ========================================
+   404 — PAGE
+======================================== */
+
+.error-page {
+  min-height: calc(100vh - 170px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 0 0;
+}
+
+/* ========================================
+   TOPLINE
+======================================== */
+
+.error-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: .08em;
+  color: var(--subtle);
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.error-content {
+  width: 100%;
+  max-width: 760px;
+  margin: auto 0;
+  padding: 100px 0;
+}
+
+.error-content .eyebrow {
+  margin-bottom: 30px;
+}
+
+.error-content h1 {
+  margin: 0;
+  font-size: clamp(54px, 9vw, 108px);
+  line-height: .98;
+  letter-spacing: -.085em;
+  font-weight: 600;
+}
+
+.error-content h1 span {
+  color: #777;
+}
+
+.error-description {
+  max-width: 480px;
+  margin: 32px 0 0;
+  color: #c0c0c0;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.error-description.secondary {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+/* ========================================
+   ACTIONS
+======================================== */
+
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.error-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 15px 18px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: .06em;
+  transition:
+    background .25s ease,
+    color .25s ease,
+    border-color .25s ease,
+    transform .25s ease;
+}
+
+.error-button span {
+  font-size: 14px;
+  transition: transform .25s ease;
+}
+
+.error-button:hover span {
+  transform: translate(3px, -3px);
+}
+
+.error-button.primary {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--bg);
+}
+
+.error-button.primary:hover {
+  background: transparent;
+  color: var(--white);
+}
+
+.error-button.secondary {
+  color: var(--text);
+}
+
+.error-button.secondary:hover {
+  border-color: var(--white);
+  background: var(--surface);
+}
+
+/* ========================================
+   BOTTOM INDEX
+======================================== */
+
+.error-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: .08em;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+
+  .error-page {
+    min-height: calc(100vh - 145px);
+    padding-top: 22px;
+  }
+
+  .error-content {
+    padding: 85px 0;
+  }
+
+  .error-content h1 {
+    font-size: clamp(52px, 13vw, 76px);
+  }
+
+  .error-description {
+    font-size: 13px;
+  }
+
+  .error-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .error-button {
+    width: 100%;
+  }
+
+  .error-bottom {
+    flex-wrap: wrap;
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 390px) {
+
+  .error-topline {
+    font-size: 8px;
+  }
+
+  .error-content h1 {
+    font-size: 49px;
+  }
+
+}

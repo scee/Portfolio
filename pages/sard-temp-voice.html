@@ -1,0 +1,772 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="SARD TempVoice — an academic project combining physical sensor acquisition, voice recognition and structured environmental data recording."
+  >
+
+  <title>SARD TempVoice — Ericleiton Mendes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Portfolio styles -->
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/timeline.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+  <link rel="stylesheet" href="../styles/case-study.css">
+
+  <!-- Project styles -->
+  <link rel="stylesheet" href="../styles/sard-temp-voice.css">
+
+</head>
+
+<body>
+
+  <main class="case-study sard-study page-shell">
+
+    <!-- ========================================
+         HERO
+    ========================================= -->
+
+    <section class="case-hero sard-hero">
+
+      <a href="data-intelligence.html" class="back-link">
+        ← BACK TO DATA &amp; INTELLIGENCE
+      </a>
+
+      <p class="eyebrow">ACADEMIC PROJECT / SARD</p>
+
+      <h1>SARD Temp<span>Voice.</span></h1>
+
+      <p class="case-subtitle">
+        Connecting physical sensor data with human input through
+        voice recognition & building a modular system for acquiring
+        and recording environmental information.
+      </p>
+
+      <div class="case-meta">
+
+        <div>
+          <span class="meta-label">PROJECT TYPE</span>
+          <span>Academic Project</span>
+        </div>
+
+        <div>
+          <span class="meta-label">COURSE</span>
+          <span>Data Acquisition &amp; Recording Systems</span>
+        </div>
+
+        <div>
+          <span class="meta-label">MAIN FOCUS</span>
+          <span>Hardware · Data Acquisition</span>
+        </div>
+
+        <div>
+          <span class="meta-label">TECHNOLOGIES</span>
+          <span>Arduino · Python · SQLite</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         01 — OVERVIEW
+    ========================================= -->
+
+    <section class="case-section">
+
+      <p class="eyebrow">01 / PROJECT OVERVIEW</p>
+
+      <div class="case-section-heading">
+        <h2>Two sources. One structured record.</h2>
+      </div>
+
+      <div class="case-text">
+
+        <p>
+          SARD TempVoice was developed as an academic exercise in
+          Data Acquisition and Recording Systems. The objective was
+          to build a modular system capable of collecting information
+          from physical sensors, capturing human input through voice
+          recognition and storing the resulting data in a structured
+          format.
+        </p>
+
+        <p>
+          The system combines temperature and humidity measurements
+          from an SHT30 sensor with a spoken description of the
+          weather conditions provided by the user.
+        </p>
+
+        <p>
+          Both sources are brought together in timestamped records,
+          creating a dataset that can be used for subsequent analysis.
+        </p>
+
+      </div>
+
+      <div class="sard-overview-grid">
+
+        <article class="sard-overview-card">
+
+          <span class="card-index">01 / PHYSICAL INPUT</span>
+
+          <h3>Sensor acquisition</h3>
+
+          <p>
+            Automatic temperature and humidity readings collected
+            through the SHT30 sensor.
+          </p>
+
+        </article>
+
+        <article class="sard-overview-card">
+
+          <span class="card-index">02 / HUMAN INPUT</span>
+
+          <h3>Voice recognition</h3>
+
+          <p>
+            Spoken weather descriptions converted into text
+            and checked against a predefined list of conditions.
+          </p>
+
+        </article>
+
+        <article class="sard-overview-card">
+
+          <span class="card-index">03 / DATA STORAGE</span>
+
+          <h3>Structured records</h3>
+
+          <p>
+            Sensor measurements, weather descriptions and timestamps
+            stored in a CSV file for later processing.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         02 — SYSTEM ARCHITECTURE
+    ========================================= -->
+
+    <section class="case-section">
+
+      <p class="eyebrow">02 / SYSTEM ARCHITECTURE</p>
+
+      <div class="case-section-heading">
+        <h2>From the physical world to a dataset.</h2>
+      </div>
+
+      <div class="case-text">
+
+        <p>
+          The system separates the hardware acquisition layer from
+          the Python processing and storage components.
+          This modular approach allows each part to handle a specific
+          responsibility.
+        </p>
+
+      </div>
+
+      <div class="sard-diagram">
+
+        <div class="sard-flow-node">
+
+          <span class="sard-flow-index">01</span>
+
+          <h3>SHT30 Sensor</h3>
+
+          <p>Temperature &amp; humidity</p>
+
+          <span class="sard-flow-tech">PHYSICAL ACQUISITION</span>
+
+        </div>
+
+        <div class="sard-flow-connector">
+          <span>↓ SERIAL / 115200 BAUD</span>
+        </div>
+
+        <div class="sard-flow-node">
+
+          <span class="sard-flow-index">02</span>
+
+          <h3>Arduino</h3>
+
+          <p>Reads and transmits sensor measurements</p>
+
+          <span class="sard-flow-tech">HARDWARE INTERFACE</span>
+
+        </div>
+
+        <div class="sard-flow-connector">
+          <span>↓ PYTHON SERIAL INPUT</span>
+        </div>
+
+        <div class="sard-flow-node sard-flow-main">
+
+          <span class="sard-flow-index">03</span>
+
+          <h3>Python Application</h3>
+
+          <p>Coordinates acquisition, recognition and recording</p>
+
+          <span class="sard-flow-tech">PROCESSING &amp; ORCHESTRATION</span>
+
+          <div class="sard-flow-branches">
+
+            <div class="sard-flow-branch">
+
+              <strong>Sensor data</strong>
+              <span>Temperature &amp; humidity</span>
+
+            </div>
+
+            <div class="sard-flow-branch">
+
+              <strong>Voice input</strong>
+              <span>Weather condition</span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="sard-flow-connector">
+          <span>↓ STRUCTURED RECORD</span>
+        </div>
+
+        <div class="sard-flow-node">
+
+          <span class="sard-flow-index">04</span>
+
+          <h3>CSV Storage</h3>
+
+          <p>Timestamped environmental records</p>
+
+          <span class="sard-flow-tech">DATA PERSISTENCE</span>
+
+        </div>
+
+        <div class="sard-flow-connector">
+          <span>↓ OPTIONAL IMPORT</span>
+        </div>
+
+        <div class="sard-flow-node sard-flow-destination">
+
+          <span class="sard-flow-index">05</span>
+
+          <h3>SQLite Database</h3>
+
+          <p>Structured database import for further use</p>
+
+          <span class="sard-flow-tech">DATABASE STORAGE</span>
+
+        </div>
+
+      </div>
+
+      <p class="section-note sard-diagram-note">
+        Simplified representation of the implemented data flow.
+        SQLite import is handled by a separate Python script.
+      </p>
+
+    </section>
+
+
+    <!-- ========================================
+         03 — HARDWARE
+    ========================================= -->
+
+    <section class="case-section">
+
+      <p class="eyebrow">03 / HARDWARE ACQUISITION</p>
+
+      <div class="case-section-heading">
+        <h2>Measuring environmental conditions.</h2>
+      </div>
+
+      <div class="case-text">
+
+        <p>
+          The hardware component uses an SHT30 temperature and
+          humidity sensor connected to an Arduino-based setup.
+          The microcontroller reads the sensor and transmits the
+          measurements over serial communication.
+        </p>
+
+        <p>
+          The transmitted message follows a simple structured
+          format, allowing the Python application to identify
+          and extract the temperature and humidity values.
+        </p>
+
+      </div>
+
+      <div class="sard-hardware-grid">
+
+        <div class="sard-hardware-visual">
+
+          <img
+            src="https://raw.githubusercontent.com/scee/SARD-TempVoice/main/diagrama.png"
+            alt="SARD TempVoice hardware and system diagram"
+            loading="lazy"
+          >
+
+          <span>PROJECT DIAGRAM / REPOSITORY</span>
+
+        </div>
+
+        <div class="sard-hardware-details">
+
+          <div class="sard-detail">
+
+            <span class="sard-detail-label">SENSOR</span>
+            <strong>SHT30</strong>
+            <p>Temperature and relative humidity</p>
+
+          </div>
+
+          <div class="sard-detail">
+
+            <span class="sard-detail-label">COMMUNICATION</span>
+            <strong>Serial</strong>
+            <p>115200 baud rate</p>
+
+          </div>
+
+          <div class="sard-detail">
+
+            <span class="sard-detail-label">OUTPUT FORMAT</span>
+            <strong>Structured message</strong>
+            <p>FF; temperature; humidity</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         04 — VOICE RECOGNITION
+    ========================================= -->
+
+    <section class="case-section">
+
+      <p class="eyebrow">04 / VOICE RECOGNITION</p>
+
+      <div class="case-section-heading">
+        <h2>Giving environmental data a human input.</h2>
+      </div>
+
+      <div class="case-text">
+
+        <p>
+          In addition to automatically acquired measurements,
+          the system asks the user to verbally describe the
+          current weather conditions.
+        </p>
+
+        <p>
+          The Python implementation uses the SpeechRecognition
+          library with Google's speech recognition service,
+          configured for Portuguese from Portugal (pt-PT).
+        </p>
+
+        <p>
+          Recognised speech is checked against a predefined
+          vocabulary of weather conditions. When recognition
+          fails or the result is not recognised as a valid
+          condition, the application requests another attempt.
+        </p>
+
+      </div>
+
+      <div class="sard-voice-panel">
+
+        <div class="sard-voice-heading">
+
+          <span class="sard-live-indicator"></span>
+
+          <span>VOICE INPUT / PT-PT</span>
+
+        </div>
+
+        <p class="sard-voice-prompt">
+          "Diz o estado do tempo..."
+        </p>
+
+        <div class="sard-weather-tags">
+
+          <span>Sol</span>
+          <span>Chuva</span>
+          <span>Nublado</span>
+          <span>Nevoeiro</span>
+          <span>Trovoada</span>
+          <span>Vento</span>
+          <span>Granizo</span>
+          <span>Céu limpo</span>
+          <span>Parcialmente nublado</span>
+
+        </div>
+
+        <p class="sard-voice-footnote">
+          Examples of conditions defined in the recognition vocabulary.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         05 — DATA RECORDING
+    ========================================= -->
+
+    <section class="case-section">
+
+      <p class="eyebrow">05 / DATA RECORDING</p>
+
+      <div class="case-section-heading">
+        <h2>Turning inputs into structured records.</h2>
+      </div>
+
+      <div class="case-text">
+
+        <p>
+          Once the sensor measurements and the spoken weather
+          condition have been collected, the application combines
+          them into a single record.
+        </p>
+
+        <p>
+          Each entry includes a timestamp, temperature, humidity
+          and the recognised weather condition. The CSV structure
+          also includes a pressure field, although pressure
+          acquisition is not implemented in the current hardware
+          configuration.
+        </p>
+
+      </div>
+
+      <div class="sard-data-preview">
+
+        <div class="sard-data-header">
+
+          <div>
+            <span class="sard-data-dot"></span>
+            <strong>registos.csv</strong>
+          </div>
+
+          <span>DATA SAMPLE</span>
+
+        </div>
+
+        <div class="sard-table-wrapper">
+
+          <table class="sard-data-table">
+
+            <thead>
+              <tr>
+                <th>Timestamp</th>
+                <th>Temp. (°C)</th>
+                <th>Humidity (%)</th>
+                <th>Condition</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>2026-01-12 16:12:38</td>
+                <td>21.97</td>
+                <td>69.17</td>
+                <td><span class="sard-condition">Fog</span></td>
+              </tr>
+
+              <tr>
+                <td>2026-01-12 16:12:43</td>
+                <td>22.00</td>
+                <td>69.17</td>
+                <td><span class="sard-condition">Clear sky</span></td>
+              </tr>
+
+              <tr>
+                <td>2026-01-12 16:12:48</td>
+                <td>21.99</td>
+                <td>69.19</td>
+                <td><span class="sard-condition">Rain</span></td>
+              </tr>
+
+              <tr>
+                <td>2026-01-12 16:13:56</td>
+                <td>22.08</td>
+                <td>69.07</td>
+                <td><span class="sard-condition">Hail</span></td>
+              </tr>
+
+              <tr>
+                <td>2026-01-12 16:14:13</td>
+                <td>22.11</td>
+                <td>69.10</td>
+                <td><span class="sard-condition">Wind</span></td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+        <p class="sard-data-caption">
+          Sample records from the repository dataset.
+          Weather labels translated for presentation.
+        </p>
+
+      </div>
+
+      <div class="sard-storage-note">
+
+        <div>
+          <span class="sard-storage-index">01</span>
+          <strong>CSV</strong>
+          <p>Primary record storage</p>
+        </div>
+
+        <div>
+          <span class="sard-storage-index">02</span>
+          <strong>SQLite</strong>
+          <p>Separate CSV-to-database import script</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         06 — IMPLEMENTATION
+    ========================================= -->
+
+    <section class="case-section">
+
+      <p class="eyebrow">06 / IMPLEMENTATION</p>
+
+      <div class="case-section-heading">
+        <h2>Modular by responsibility.</h2>
+      </div>
+
+      <div class="case-text">
+
+        <p>
+          The Python implementation separates the main tasks
+          into individual modules. The application coordinates
+          the workflow, while dedicated scripts handle sensor
+          input, speech recognition and data persistence.
+        </p>
+
+      </div>
+
+      <div class="sard-modules-grid">
+
+        <article class="sard-module">
+
+          <span class="card-index">01</span>
+
+          <h3>app.py</h3>
+
+          <p>
+            Main application loop. Coordinates sensor readings,
+            voice input and record creation.
+          </p>
+
+        </article>
+
+        <article class="sard-module">
+
+          <span class="card-index">02</span>
+
+          <h3>read_data.py</h3>
+
+          <p>
+            Handles serial communication and filters incoming
+            sensor messages.
+          </p>
+
+        </article>
+
+        <article class="sard-module">
+
+          <span class="card-index">03</span>
+
+          <h3>voice_recognition.py</h3>
+
+          <p>
+            Captures microphone input, performs speech recognition
+            and checks the recognised weather condition.
+          </p>
+
+        </article>
+
+        <article class="sard-module">
+
+          <span class="card-index">04</span>
+
+          <h3>update_file.py</h3>
+
+          <p>
+            Initialises the CSV file and appends timestamped
+            records.
+          </p>
+
+        </article>
+
+        <article class="sard-module">
+
+          <span class="card-index">05</span>
+
+          <h3>csv_to_bd.py</h3>
+
+          <p>
+            Provides a separate workflow to import CSV records
+            into an SQLite database.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         07 — REFLECTION
+    ========================================= -->
+
+    <section class="case-section">
+
+      <p class="eyebrow">07 / REFLECTION</p>
+
+      <div class="case-section-heading">
+        <h2>Integrating hardware, software and interaction.</h2>
+      </div>
+
+      <div class="case-text">
+
+        <p>
+          This project provided practical experience in connecting
+          physical sensors with software-based data processing.
+          It required working across different layers of a system:
+          hardware communication, input capture, validation,
+          data formatting and persistence.
+        </p>
+
+        <p>
+          One of the most interesting aspects was combining
+          automatic measurements with information supplied
+          by a user, turning two different types of input
+          into a shared data structure.
+        </p>
+
+        <p>
+          It also reinforced the importance of modular design:
+          separating acquisition, processing and storage makes
+          the system easier to understand and extend.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         PROJECT DETAILS
+    ========================================= -->
+
+    <section class="case-section sard-final-section">
+
+      <p class="eyebrow">PROJECT DETAILS</p>
+
+      <div class="sard-final-content">
+
+        <div>
+          <h2>Built through experimentation.</h2>
+
+          <p>
+            An academic exploration of sensor acquisition,
+            voice interaction and structured environmental data.
+          </p>
+        </div>
+
+        <div class="sard-project-links">
+
+          <a
+            href="https://github.com/scee/SARD-TempVoice"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-cta"
+          >
+            VIEW SOURCE CODE ↗
+          </a>
+
+          <a
+            href="https://github.com/scee/SARD-TempVoice/blob/main/RelatorioDoProjeto.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-cta"
+          >
+            VIEW PROJECT REPORT ↗
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <section class="sard-footer">
+
+      <a href="data-intelligence.html" class="back-link">
+        ← BACK TO DATA &amp; INTELLIGENCE
+      </a>
+
+      <a href="../index.html" class="back-link">
+        BACK TO PORTFOLIO ↑
+      </a>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="CrawlX — A web crawling system developed to explore concurrent execution and performance analysis."
+  >
+
+  <title>CrawlX — Ericleiton Mendes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/timeline.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+  <link rel="stylesheet" href="../styles/case-study.css">
+
+  <script src="../scripts/main.js" defer></script>
+  <script src="../scripts/navigation.js" defer></script>
+</head>
+
+<body>
+  <div class="page-shell">
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+      <a
+        class="wordmark"
+        href="../index.html"
+        aria-label="Ericleiton Mendes home"
+      >
+        EM<span>.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html#roadmap">Roadmap</a>
+        <a href="../index.html#about">About</a>
+        <a href="mailto:cleytuc@gmail.com">
+          Contact <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <span class="header-index">PROJECT / 04</span>
+
+    </header>
+
+
+    <main>
+
+      <!-- PROJECT HERO -->
+      <section class="case-hero section-wrap">
+
+        <a href="systems-engineering.html" class="back-link">
+          ← BACK TO SYSTEMS & ENGINEERING
+        </a>
+
+        <p class="eyebrow">
+          SYSTEMS & ENGINEERING / PROJECT 01
+        </p>
+
+        <h1>
+          CrawlX<span class="heading-period">.</span>
+        </h1>
+
+        <p class="case-subtitle">
+          Exploring concurrency, web crawling and performance
+          through the development of an automated crawling system.
+        </p>
+
+        <div class="case-meta">
+
+          <div>
+            <span class="meta-label">PROJECT TYPE</span>
+            <span>Independent Technical Project</span>
+          </div>
+
+          <div>
+            <span class="meta-label">ROLE</span>
+            <span>System Design & Development</span>
+          </div>
+
+          <div>
+            <span class="meta-label">FOCUS</span>
+            <span>Web Crawling · Concurrency · Benchmarking</span>
+          </div>
+
+          <div>
+            <span class="meta-label">TECHNOLOGIES</span>
+            <span>Python · SQLite · ThreadPoolExecutor · Pytest</span>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- OVERVIEW -->
+      <section class="case-section section-wrap">
+
+        <div class="case-section-heading">
+          <p class="eyebrow">01 / THE PROJECT</p>
+          <h2>Understanding what happens behind the scenes.</h2>
+        </div>
+
+        <div class="case-text">
+
+          <p>
+            CrawlX is a web crawling system developed to explore
+            how websites can be automatically discovered, accessed,
+            processed and stored.
+          </p>
+
+          <p>
+            Beyond collecting web pages, the project focuses on
+            understanding how different execution models affect
+            the performance of a crawling system.
+          </p>
+
+          <p>
+            The implementation explores sequential and concurrent
+            execution, allowing both approaches to be evaluated
+            under controlled conditions.
+          </p>
+
+          <p>
+            The project also incorporates performance measurements
+            and automated tests to make the implementation more
+            reliable and the experiments reproducible.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- OBJECTIVES -->
+      <section class="case-section section-wrap">
+
+        <div class="case-section-heading">
+          <p class="eyebrow">02 / THE OBJECTIVES</p>
+          <h2>More than collecting pages.</h2>
+        </div>
+
+        <div class="comparison-grid">
+
+          <article class="comparison-item">
+            <div class="comparison-heading">
+              <div>
+                <span class="comparison-index">01</span>
+                <h3>Automated crawling</h3>
+              </div>
+            </div>
+
+            <p class="comparison-description">
+              Develop a system capable of discovering URLs,
+              retrieving web pages, extracting relevant content
+              and maintaining structured records.
+            </p>
+          </article>
+
+
+          <article class="comparison-item">
+            <div class="comparison-heading">
+              <div>
+                <span class="comparison-index">02</span>
+                <h3>Concurrent execution</h3>
+              </div>
+            </div>
+
+            <p class="comparison-description">
+              Explore how multiple workers can process crawling
+              tasks concurrently and how this approach compares
+              with sequential execution.
+            </p>
+          </article>
+
+
+          <article class="comparison-item">
+            <div class="comparison-heading">
+              <div>
+                <span class="comparison-index">03</span>
+                <h3>Performance analysis</h3>
+              </div>
+            </div>
+
+            <p class="comparison-description">
+              Measure execution time, speedup, efficiency and
+              throughput to understand the impact of different
+              worker configurations.
+            </p>
+          </article>
+
+
+          <article class="comparison-item">
+            <div class="comparison-heading">
+              <div>
+                <span class="comparison-index">04</span>
+                <h3>Reliability & testing</h3>
+              </div>
+            </div>
+
+            <p class="comparison-description">
+              Implement automated tests and mechanisms for
+              URL management, request handling, crawling
+              permissions and persistent storage.
+            </p>
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- SYSTEM ARCHITECTURE -->
+      <section class="case-section section-wrap">
+
+        <div class="case-section-heading">
+          <p class="eyebrow">03 / SYSTEM ARCHITECTURE</p>
+          <h2>How the system works.</h2>
+
+          <p class="section-note">
+            A modular architecture separating crawling logic,
+            execution strategies and data persistence.
+          </p>
+        </div>
+
+        <div class="case-text">
+
+          <p>
+            CrawlX follows a modular architecture where the
+            central crawling engine coordinates the main
+            components of the system.
+          </p>
+
+          <p>
+            The URL manager controls the crawling queue,
+            the fetcher handles HTTP requests, the parser
+            extracts page information and the storage layer
+            maintains the collected data using SQLite.
+          </p>
+
+          <p>
+            Execution strategies determine how crawling tasks
+            are processed. The sequential implementation
+            provides a baseline, while the threaded strategy
+            distributes work across multiple workers.
+          </p>
+
+        </div>
+
+        <!-- ARCHITECTURE VISUAL -->
+        <div class="architecture-frame">
+
+          <div class="architecture-placeholder">
+            <span class="eyebrow">ARCHITECTURE DIAGRAM</span>
+
+            <p>
+              [ Architecture diagram goes here ]
+            </p>
+
+            <span class="meta-label">
+              Suggested asset: ../media/crawlx_architecture.png
+            </span>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- PERFORMANCE -->
+      <section class="case-section section-wrap">
+
+        <div class="case-section-heading">
+          <p class="eyebrow">04 / PERFORMANCE EXPERIMENTS</p>
+          <h2>Measuring the impact of concurrency.</h2>
+        </div>
+
+        <div class="case-text">
+
+          <p>
+            One of the central goals of CrawlX is to evaluate
+            how concurrent execution affects crawling performance.
+          </p>
+
+          <p>
+            To make the comparison meaningful, the benchmark
+            runner uses a controlled local HTTP server with
+            configurable response latency.
+          </p>
+
+          <p>
+            Different worker configurations are tested across
+            repeated executions. The execution order is randomized
+            to reduce potential ordering bias.
+          </p>
+
+          <p>
+            Results are aggregated using statistical measurements,
+            including mean, median and standard deviation.
+            Speedup, parallel efficiency and throughput are
+            also calculated to compare the execution strategies.
+          </p>
+
+        </div>
+
+        <div class="comparison-grid">
+
+          <article class="comparison-item">
+            <div class="comparison-heading">
+              <div>
+                <span class="comparison-index">01</span>
+                <h3>Sequential baseline</h3>
+              </div>
+            </div>
+
+            <p class="comparison-description">
+              Pages are processed one at a time, providing
+              a reference point for performance comparisons.
+            </p>
+          </article>
+
+          <article class="comparison-item">
+            <div class="comparison-heading">
+              <div>
+                <span class="comparison-index">02</span>
+                <h3>Threaded execution</h3>
+              </div>
+            </div>
+
+            <p class="comparison-description">
+              Multiple workers process pages concurrently
+              using Python's ThreadPoolExecutor.
+            </p>
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- PROJECT GALLERY -->
+      <section class="case-section gallery-section section-wrap">
+
+        <div class="case-section-heading">
+
+          <p class="eyebrow">05 / VISUAL DOCUMENTATION</p>
+
+          <h2>Inside CrawlX.</h2>
+
+          <p class="section-note">
+            Selected screenshots from the implementation,
+            dashboard and performance experiments.
+          </p>
+
+        </div>
+
+
+        <div class="crawlx-gallery">
+
+          <!-- DASHBOARD OVERVIEW -->
+          <figure class="crawlx-gallery-item gallery-featured">
+
+            <div class="gallery-image">
+              <img
+                src="../media/crawlx_dashboard.png"
+                alt="CrawlX dashboard overview"
+                loading="lazy"
+              >
+            </div>
+
+            <figcaption>
+              <span class="eyebrow">01 / DASHBOARD</span>
+              <h3>System overview</h3>
+              <p>
+                General view of crawling activity and
+                collected information.
+              </p>
+            </figcaption>
+
+          </figure>
+
+
+          <!-- PERFORMANCE -->
+          <figure class="crawlx-gallery-item">
+
+            <div class="gallery-image">
+              <img
+                src="../media/crawlx_performance.png"
+                alt="CrawlX performance analysis dashboard"
+                loading="lazy"
+              >
+            </div>
+
+            <figcaption>
+              <span class="eyebrow">02 / PERFORMANCE</span>
+              <h3>Benchmark analysis</h3>
+              <p>
+                Visualizing the performance of different
+                execution configurations.
+              </p>
+            </figcaption>
+
+          </figure>
+
+
+          <!-- CRAWLING -->
+          <figure class="crawlx-gallery-item">
+
+            <div class="gallery-image">
+              <img
+                src="../media/crawlx_live.png"
+                alt="CrawlX live crawler interface"
+                loading="lazy"
+              >
+            </div>
+
+            <figcaption>
+              <span class="eyebrow">03 / CRAWLING</span>
+              <h3>Live crawling</h3>
+              <p>
+                A closer look at the crawling process
+                and its execution.
+              </p>
+            </figcaption>
+
+          </figure>
+
+
+          <!-- RESULTS -->
+          <figure class="crawlx-gallery-item">
+
+            <div class="gallery-image">
+              <img
+                src="../media/crawlx_results.png"
+                alt="CrawlX benchmark results"
+                loading="lazy"
+              >
+            </div>
+
+            <figcaption>
+              <span class="eyebrow">04 / RESULTS</span>
+              <h3>Experimental results</h3>
+              <p>
+                Benchmark results and collected performance
+                measurements.
+              </p>
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </section>
+
+
+      <!-- OUTCOME -->
+      <section class="case-section outcome-section section-wrap">
+
+        <p class="eyebrow">06 / WHAT I EXPLORED</p>
+
+        <h2>
+          From implementation
+          <span>to experimentation.</span>
+        </h2>
+
+        <p class="outcome-description">
+          CrawlX provided an opportunity to work with the
+          engineering challenges behind automated web crawling,
+          particularly concurrency, resource coordination,
+          data persistence and performance evaluation.
+          Rather than focusing exclusively on whether the
+          crawler works, the project also investigates
+          how different execution approaches behave
+          under controlled conditions.
+        </p>
+
+        <p class="outcome-note">
+          An independent technical project developed by
+          Ericleiton Mendes.
+        </p>
+
+      </section>
+
+
+      <!-- PROJECT LINKS -->
+      <section class="case-links section-wrap">
+
+        <div>
+          <p class="eyebrow">WANT TO TAKE A CLOSER LOOK?</p>
+          <h2>Explore the project.</h2>
+        </div>
+
+        <a
+          href="https://github.com/scee/CrawlX"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="about-button secondary"
+        >
+          View source on GitHub
+          <span aria-hidden="true">↗</span>
+        </a>
+
+      </section>
+
+
+      <!-- BACK TO SYSTEMS -->
+      <section class="next-project section-wrap">
+
+        <div>
+          <p class="eyebrow">BACK TO THE JOURNEY</p>
+          <h2>
+            Systems & Engineering<span class="heading-period">.</span>
+          </h2>
+          <p>
+            Explore more of the engineering work and technical
+            foundations behind the software.
+          </p>
+        </div>
+
+        <a href="systems-engineering.html" class="text-link">
+          Back to Systems & Engineering
+          <span aria-hidden="true">↗</span>
+        </a>
+
+      </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer section-wrap">
+
+      <span>
+        © <span data-year></span> ERICLEITON MENDES
+      </span>
+
+      <span>BUILT WITH INTENTION.</span>
+
+      <a href="#" class="back-top">
+        BACK TO TOP ↑
+      </a>
+
+    </footer>
+
+  </div>
+</body>
+</html>

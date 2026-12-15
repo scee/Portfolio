@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="A multimodal personal wellbeing project combining wearable, smartphone, weather and contextual data to explore behavioural patterns through unsupervised learning.">
+
+  <title>Personal Wellbeing — Ericleiton Mendes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/case-study.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+
+  <script src="../scripts/main.js" defer></script>
+</head>
+
+<body>
+<div class="page-shell">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a class="wordmark" href="../index.html">EM<span>.</span></a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html#roadmap">Roadmap</a>
+      <a href="../index.html#about">About</a>
+      <a href="mailto:cleytuc@gmail.com">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <span class="header-index">CHECKPOINT / 02</span>
+  </header>
+
+
+  <main>
+
+    <!-- PROJECT HERO -->
+    <section class="case-hero">
+
+      <a class="back-link" href="data-intelligence.html">
+        ← BACK TO DATA & INTELLIGENCE
+      </a>
+
+      <p class="eyebrow">DATA ANALYSIS / UNSUPERVISED LEARNING</p>
+
+      <h1>
+        Personal Wellbeing<span class="heading-period">.</span>
+      </h1>
+
+      <p class="case-lead">
+        Exploring personal wellbeing through data.
+
+        A multimodal data analysis project combining wearable activity,
+        smartphone usage, weather conditions and contextual information
+        to investigate behavioural patterns using unsupervised learning.
+      </p>
+
+      <div class="case-meta">
+
+        <div>
+          <span>PROJECT TYPE</span>
+          <strong>Academic / Group Project</strong>
+        </div>
+
+        <div>
+          <span>FIELD</span>
+          <strong>Data Science & Machine Learning</strong>
+        </div>
+
+        <div>
+          <span>MAIN APPROACH</span>
+          <strong>Unsupervised Learning</strong>
+        </div>
+
+        <div>
+          <span>TOOLS</span>
+          <strong>Python / Pandas / Scikit-learn</strong>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- OVERVIEW -->
+    <section class="case-section">
+
+      <p class="eyebrow">01 / THE IDEA</p>
+
+      <h2>More than just activity tracking.</h2>
+
+      <p>
+        Personal wellbeing is influenced by several interconnected
+        factors. Physical activity, sleep, digital habits, environmental
+        conditions and emotional context can all provide different
+        perspectives on an individual's daily behaviour.
+      </p>
+
+      <p>
+        The goal of this academic project was to bring these different
+        data sources together into a single dataset and explore whether
+        meaningful behavioural patterns could be identified through
+        unsupervised machine learning.
+      </p>
+
+    </section>
+
+
+    <!-- DATA SOURCES -->
+    <section class="case-section">
+
+      <p class="eyebrow">02 / DATA COLLECTION</p>
+
+      <h2>Four sources. One broader picture.</h2>
+
+      <div class="wellbeing-sources">
+
+        <article class="wellbeing-source">
+          <span class="source-number">01</span>
+          <h3>Fitbit</h3>
+          <p>
+            Physiological and activity-related information, including
+            heart rate, sleep stages, HRV, steps, distance, calories
+            and body temperature.
+          </p>
+        </article>
+
+        <article class="wellbeing-source">
+          <span class="source-number">02</span>
+          <h3>ActionDash</h3>
+          <p>
+            Smartphone usage patterns, including screen time,
+            unlock frequency and notifications.
+          </p>
+        </article>
+
+        <article class="wellbeing-source">
+          <span class="source-number">03</span>
+          <h3>Weather Data</h3>
+          <p>
+            Environmental variables such as temperature, humidity,
+            cloudiness, wind, rainfall and UV index.
+          </p>
+        </article>
+
+        <article class="wellbeing-source">
+          <span class="source-number">04</span>
+          <h3>Contextual Records</h3>
+          <p>
+            Self-reported emotional context, including mood
+            and stress-related information.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- DATA PREPARATION -->
+    <section class="case-section">
+
+      <p class="eyebrow">03 / DATA ENGINEERING</p>
+
+      <h2>Building the dataset.</h2>
+
+      <p>
+        Before applying machine learning algorithms, the different
+        sources had to be consolidated and prepared.
+
+        This involved merging exported Fitbit records, integrating
+        ActionDash and weather information, recovering missing
+        variables and incorporating contextual data.
+      </p>
+
+      <p>
+        The preprocessing stage also included removing redundant
+        and duplicated attributes, handling missing values and
+        preparing the resulting dataset for unsupervised learning.
+      </p>
+
+      <div class="wellbeing-stats">
+
+        <div class="wellbeing-stat">
+          <strong>14,029</strong>
+          <span>Observations</span>
+        </div>
+
+        <div class="wellbeing-stat">
+          <strong>262</strong>
+          <span>Variables</span>
+        </div>
+
+        <div class="wellbeing-stat">
+          <strong>0</strong>
+          <span>Missing values after final preprocessing</span>
+        </div>
+
+      </div>
+
+      <p class="case-note">
+        The final dataset was organized around 30-second sleep-stage
+        epochs, with additional physiological, digital, weather
+        and contextual variables.
+      </p>
+
+    </section>
+
+
+    <!-- FEATURE GROUPS -->
+    <section class="case-section">
+
+      <p class="eyebrow">04 / FEATURE ENGINEERING</p>
+
+      <h2>Three perspectives on behaviour.</h2>
+
+      <p>
+        Instead of applying clustering to all variables at once,
+        the features were organized into three groups. This made
+        it possible to explore different dimensions of personal
+        behaviour separately.
+      </p>
+
+      <div class="wellbeing-groups">
+
+        <article class="wellbeing-group">
+          <span class="eyebrow">FEATURE GROUP / 01</span>
+          <h3>Digital Behaviour</h3>
+          <p>
+            Focused on smartphone usage and digital activity.
+          </p>
+          <div class="tag-list">
+            <span>Screen Time</span>
+            <span>Unlocks</span>
+            <span>Notifications</span>
+            <span>Hourly Activity</span>
+          </div>
+        </article>
+
+        <article class="wellbeing-group">
+          <span class="eyebrow">FEATURE GROUP / 02</span>
+          <h3>Physical Activity</h3>
+          <p>
+            Focused on physiological indicators, sleep and physical activity.
+          </p>
+          <div class="tag-list">
+            <span>Heart Rate</span>
+            <span>Sleep</span>
+            <span>HRV</span>
+            <span>Steps</span>
+            <span>Calories</span>
+            <span>Body Temperature</span>
+          </div>
+        </article>
+
+        <article class="wellbeing-group">
+          <span class="eyebrow">FEATURE GROUP / 03</span>
+          <h3>Context</h3>
+          <p>
+            Focused on emotional, temporal and environmental variables.
+          </p>
+          <div class="tag-list">
+            <span>Mood</span>
+            <span>Stress</span>
+            <span>Weather</span>
+            <span>Time of Day</span>
+            <span>Day of Week</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- MACHINE LEARNING -->
+    <section class="case-section">
+
+      <p class="eyebrow">05 / UNSUPERVISED LEARNING</p>
+
+      <h2>Searching for hidden patterns.</h2>
+
+      <p>
+        Each feature group went through feature selection,
+        standardization using StandardScaler and dimensionality
+        reduction using Principal Component Analysis (PCA).
+      </p>
+
+      <p>
+        Four clustering algorithms were implemented and compared
+        to explore different ways of grouping observations.
+      </p>
+
+      <div class="wellbeing-algorithms">
+
+        <article>
+          <span>01</span>
+          <h3>K-Means</h3>
+          <p>
+            Partition-based clustering using a predefined number
+            of clusters.
+          </p>
+        </article>
+
+        <article>
+          <span>02</span>
+          <h3>Gaussian Mixture Models</h3>
+          <p>
+            Probabilistic clustering based on Gaussian distributions.
+          </p>
+        </article>
+
+        <article>
+          <span>03</span>
+          <h3>HDBSCAN</h3>
+          <p>
+            Density-based clustering capable of identifying
+            clusters of varying density and noise.
+          </p>
+        </article>
+
+        <article>
+          <span>04</span>
+          <h3>Agglomerative Clustering</h3>
+          <p>
+            Hierarchical clustering that progressively merges
+            observations into groups.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- RESULTS -->
+    <section class="case-section">
+
+      <p class="eyebrow">06 / EVALUATION</p>
+
+      <h2>Comparing different approaches.</h2>
+
+      <p>
+        The algorithms were evaluated and compared using metrics
+        such as the Silhouette Score, number of generated clusters
+        and execution time.
+      </p>
+
+      <p>
+        The results were exported into comparison tables, cluster
+        summaries and visual plots for each feature group.
+      </p>
+
+      <p>
+        Rather than assuming that one algorithm would perform best
+        across every type of data, the project examined how the
+        clustering approaches behaved under different feature
+        configurations.
+      </p>
+
+      <p class="case-note">
+        Detailed metric values and visual comparisons are available
+        in the repository's generated results.
+      </p>
+
+    </section>
+
+
+    <!-- LEARNINGS -->
+    <section class="case-section case-outcome">
+
+      <p class="eyebrow">07 / WHAT I LEARNED</p>
+
+      <h2>The work behind the model matters.</h2>
+
+      <p>
+        One of the main takeaways from this project was understanding
+        how much work happens before a machine learning algorithm
+        is even applied.
+      </p>
+
+      <p>
+        Combining different data sources introduced challenges
+        involving timestamps, missing information, data consistency
+        and feature organization. Preparing the dataset required
+        as much attention as the modelling stage itself.
+      </p>
+
+      <p>
+        The project also provided practical experience in comparing
+        unsupervised learning algorithms and interpreting their
+        behaviour across different groups of variables.
+      </p>
+
+    </section>
+
+
+    <!-- TECHNOLOGIES -->
+    <section class="case-section">
+
+      <p class="eyebrow">TECH STACK</p>
+
+      <div class="tag-list">
+        <span>Python</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+        <span>Scikit-learn</span>
+        <span>Matplotlib</span>
+        <span>StandardScaler</span>
+        <span>PCA</span>
+        <span>K-Means</span>
+        <span>GMM</span>
+        <span>HDBSCAN</span>
+        <span>Agglomerative Clustering</span>
+        <span>Excel</span>
+      </div>
+
+    </section>
+
+
+    <!-- PROJECT LINKS -->
+    <section class="case-section case-project-links">
+
+      <a
+        href="https://github.com/scee/Personal-WellBeing-TP-"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="about-button primary"
+      >
+        VIEW SOURCE CODE ↗
+      </a>
+
+      <a href="data-intelligence.html" class="text-link">
+        ← Back to Data & Intelligence
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <span>© <span data-year></span> ERICLEITON MENDES</span>
+    <span>BUILT WITH INTENTION.</span>
+    <a href="../index.html" class="back-top">BACK TO HOME ↑</a>
+  </footer>
+
+</div>
+</body>
+</html>

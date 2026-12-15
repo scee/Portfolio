@@ -1,0 +1,23 @@
+.roadmap-section { padding: 112px 0 116px; }
+.timeline { position: relative; margin-left: 22px; }
+.timeline::before { content: ''; position: absolute; top: 0; bottom: 42px; left: 0; width: 1px; background: var(--line-strong); }
+.timeline-item { position: relative; display: grid; grid-template-columns: 110px 1fr; gap: 20px; padding: 0 0 64px; }
+.timeline-item:last-child { padding-bottom: 28px; }
+.timeline-marker { position: relative; display: flex; justify-content: flex-start; padding-left: 28px; }
+.timeline-marker::before { content: ''; position: absolute; left: -4px; top: 1px; width: 9px; height: 9px; border: 1px solid #777; border-radius: 50%; background: var(--bg); transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+.timeline-marker span { color: var(--subtle); font: 10px var(--font-mono); }
+.timeline-content { padding: 0 0 36px; border-bottom: 1px solid var(--line); transition: transform .25s ease; }
+.timeline-item:last-child .timeline-content { border-bottom: 0; }
+.timeline-item:hover .timeline-content { transform: translateX(7px); }
+.timeline-item:hover .timeline-marker::before { background: var(--white); border-color: var(--white); transform: scale(1.2); }
+.timeline-topline { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 17px; color: var(--subtle); font-size: 8px; }
+.timeline-content h3 { margin: 0; font-size: clamp(26px, 3.2vw, 38px); font-weight: 500; letter-spacing: -.06em; }
+.timeline-content > p { max-width: 550px; margin: 12px 0 0; color: #999; font-size: 13px; line-height: 1.8; }
+.timeline-footnote { margin: 28px 0 0 22px; color: var(--subtle); font-size: 8px; }
+.checkpoint-hero { padding: 92px 0 68px; border-bottom: 1px solid var(--line); }
+.checkpoint-hero .eyebrow { margin-bottom: 20px; }
+.checkpoint-hero h1 { max-width: 850px; }
+.checkpoint-hero .lead { max-width: 620px; margin: 24px 0 0; color: var(--muted); font-size: 14px; line-height: 1.9; }
+.checkpoint-body { padding: 64px 0 110px; }
+.checkpoint-body .section-heading { margin-bottom: 28px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }

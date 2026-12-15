@@ -1,0 +1,597 @@
+
+/* ========================================
+   SARD TEMPVOICE — DESIGN TOKENS
+======================================== */
+
+.sard-study {
+  --sard-accent: #65b89b;
+  --sard-accent-soft: rgba(101, 184, 155, .09);
+  --sard-border: var(--line);
+}
+
+/* ========================================
+   HERO
+======================================== */
+
+.sard-hero h1 {
+  font-size: clamp(3.2rem, 8vw, 6.5rem);
+}
+
+.sard-hero h1 span {
+  color: #777;
+}
+
+/* ========================================
+   OVERVIEW
+======================================== */
+
+.sard-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.sard-overview-card {
+  min-width: 0;
+  padding: 1.8rem;
+  border: 1px solid var(--sard-border);
+  background: var(--surface);
+}
+
+.sard-overview-card .card-index {
+  display: block;
+  margin-bottom: 2rem;
+  color: var(--sard-accent);
+  font: 9px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.sard-overview-card h3 {
+  margin: 0 0 .8rem;
+  font-size: 1.1rem;
+}
+
+.sard-overview-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.8;
+}
+
+/* ========================================
+   SYSTEM ARCHITECTURE
+======================================== */
+
+.sard-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .7rem;
+  margin-top: 3rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px),
+    #101010;
+  background-size: 28px 28px;
+}
+
+.sard-flow-node {
+  width: min(100%, 470px);
+  padding: 1.5rem 2rem;
+  border: 1px solid var(--line-strong);
+  background: #141414;
+  text-align: center;
+}
+
+.sard-flow-index {
+  display: block;
+  margin-bottom: .7rem;
+  color: var(--sard-accent);
+  font: 9px var(--font-mono);
+}
+
+.sard-flow-node h3 {
+  margin: 0 0 .4rem;
+  font-size: 1.1rem;
+}
+
+.sard-flow-node p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8rem;
+  line-height: 1.7;
+}
+
+.sard-flow-tech {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--subtle);
+  font: 8px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.sard-flow-main {
+  border-color: var(--sard-accent);
+  background: var(--sard-accent-soft);
+}
+
+.sard-flow-main h3 {
+  color: var(--sard-accent);
+}
+
+.sard-flow-branches {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .7rem;
+  margin-top: 1.5rem;
+}
+
+.sard-flow-branch {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: rgba(0,0,0,.2);
+  text-align: left;
+}
+
+.sard-flow-branch strong {
+  font-size: .8rem;
+}
+
+.sard-flow-branch span {
+  color: var(--muted);
+  font-size: .7rem;
+}
+
+.sard-flow-connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .2rem;
+  color: var(--sard-accent);
+  font: 8px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.sard-flow-connector::before {
+  content: "";
+  width: 1px;
+  height: 17px;
+  background: var(--sard-accent);
+}
+
+.sard-flow-connector::after {
+  content: "";
+  width: 1px;
+  height: 10px;
+  background: var(--sard-accent);
+}
+
+.sard-flow-destination {
+  border-color: rgba(101,184,155,.45);
+}
+
+.sard-diagram-note {
+  margin: 1rem 0 0;
+}
+
+/* ========================================
+   HARDWARE
+======================================== */
+
+.sard-hardware-grid {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 2rem;
+  align-items: stretch;
+  margin-top: 3rem;
+}
+
+.sard-hardware-visual {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.sard-hardware-visual img {
+  display: block;
+  width: 100%;
+  max-height: 430px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.sard-hardware-visual > span {
+  display: block;
+  margin-top: 1rem;
+  color: var(--subtle);
+  font: 8px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.sard-hardware-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+}
+
+.sard-detail {
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.sard-detail-label {
+  display: block;
+  margin-bottom: .6rem;
+  color: var(--sard-accent);
+  font: 8px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.sard-detail strong {
+  display: block;
+  margin-bottom: .35rem;
+  font-size: 1rem;
+}
+
+.sard-detail p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   VOICE RECOGNITION
+======================================== */
+
+.sard-voice-panel {
+  margin-top: 3rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.sard-voice-heading {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  color: var(--subtle);
+  font: 9px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.sard-live-indicator {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sard-accent);
+  box-shadow: 0 0 10px rgba(101,184,155,.35);
+}
+
+.sard-voice-prompt {
+  margin: 2rem 0;
+  color: var(--text);
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: -.05em;
+}
+
+.sard-weather-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+
+.sard-weather-tags span {
+  padding: .6rem .8rem;
+  border: 1px solid var(--line);
+  color: #bbb;
+  font: 9px var(--font-mono);
+}
+
+.sard-voice-footnote {
+  margin: 1.5rem 0 0;
+  color: var(--subtle);
+  font-size: .72rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   CSV PREVIEW
+======================================== */
+
+.sard-data-preview {
+  margin-top: 3rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #101010;
+}
+
+.sard-data-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.3rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--subtle);
+  font: 8px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.sard-data-header > div {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  color: var(--text);
+}
+
+.sard-data-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sard-accent);
+}
+
+.sard-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.sard-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.sard-data-table th,
+.sard-data-table td {
+  padding: 1rem 1.3rem;
+  border-bottom: 1px solid var(--line);
+  font: 9px var(--font-mono);
+}
+
+.sard-data-table th {
+  color: var(--subtle);
+  font-weight: 400;
+  font-size: 8px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.sard-data-table td {
+  color: #bbb;
+}
+
+.sard-data-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.sard-condition {
+  color: var(--sard-accent);
+}
+
+.sard-data-caption {
+  margin: 0;
+  padding: 1rem 1.3rem;
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .7rem;
+  line-height: 1.6;
+}
+
+.sard-storage-note {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.sard-storage-note > div {
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+}
+
+.sard-storage-index {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--sard-accent);
+  font: 9px var(--font-mono);
+}
+
+.sard-storage-note strong {
+  font-size: 1rem;
+}
+
+.sard-storage-note p {
+  margin: .4rem 0 0;
+  color: var(--muted);
+  font-size: .75rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   PYTHON MODULES
+======================================== */
+
+.sard-modules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.sard-module {
+  min-width: 0;
+  padding: 1.8rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.sard-module .card-index {
+  display: block;
+  margin-bottom: 1.5rem;
+  color: var(--sard-accent);
+  font: 9px var(--font-mono);
+}
+
+.sard-module h3 {
+  margin: 0 0 .8rem;
+  font-size: 1rem;
+}
+
+.sard-module p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8rem;
+  line-height: 1.8;
+}
+
+/* ========================================
+   FINAL SECTION
+======================================== */
+
+.sard-final-section {
+  display: block;
+}
+
+.sard-final-content {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.sard-final-content h2 {
+  max-width: 500px;
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -.06em;
+}
+
+.sard-final-content p {
+  max-width: 480px;
+  margin: 0;
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.8;
+}
+
+.sard-project-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+  flex-shrink: 0;
+}
+
+.sard-project-links .project-cta {
+  margin: 0;
+}
+
+.sard-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 3rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.sard-footer .back-link {
+  margin: 0;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+  .sard-overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sard-hardware-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sard-hardware-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
+
+  .sard-modules-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sard-final-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .sard-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sard-overview-card {
+    padding: 1.5rem;
+  }
+
+  .sard-flow-node {
+    padding: 1.3rem 1rem;
+  }
+
+  .sard-flow-branches {
+    grid-template-columns: 1fr;
+  }
+
+  .sard-hardware-details {
+    grid-template-columns: 1fr;
+  }
+
+  .sard-storage-note {
+    grid-template-columns: 1fr;
+  }
+
+  .sard-data-table th,
+  .sard-data-table td {
+    padding: .85rem 1rem;
+  }
+
+  .sard-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sard-study * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+
+}

@@ -1,0 +1,662 @@
+
+/* ========================================
+   CASE STUDY — DESIGN TOKENS
+======================================== */
+
+.case-study {
+  --border: var(--line);
+  --accent: var(--white);
+  --text-muted: var(--muted);
+  --text-primary: var(--text);
+
+  width: 100%;
+  min-width: 0;
+}
+
+/* ========================================
+   CASE HERO
+======================================== */
+
+.case-hero {
+  padding: 3rem 0 5rem;
+}
+
+.back-link {
+  display: inline-flex;
+  gap: 12px;
+  margin-bottom: 4rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.case-hero h1 {
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(3.5rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.085em;
+  font-weight: 600;
+}
+
+.case-subtitle {
+  max-width: 650px;
+  margin: 0;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.case-meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.case-meta div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.meta-label,
+.comparison-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+/* ========================================
+   CASE SECTIONS — GENERAL
+======================================== */
+
+.case-section {
+  padding: 5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.case-section-heading {
+  max-width: 700px;
+  margin-bottom: 3rem;
+}
+
+.case-section-heading h2 {
+  margin: 1rem 0 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.065em;
+  font-weight: 500;
+}
+
+.case-text {
+  max-width: 760px;
+  margin-left: auto;
+  min-width: 0;
+}
+
+.case-text p {
+  margin: 0 0 1.5rem;
+  line-height: 1.9;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.case-text p:last-child {
+  margin-bottom: 0;
+}
+
+.section-note {
+  max-width: 520px;
+  margin-top: 1rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   ECLIPSE — PAGE LAYOUT
+======================================== */
+
+/* Each section becomes a controlled two-column layout.
+   Heading on the left, content on the right. */
+
+.eclipse-study .case-section {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.85fr)
+    minmax(0, 1.15fr);
+  column-gap: clamp(2rem, 7vw, 6rem);
+  row-gap: 2rem;
+  align-items: start;
+}
+
+.eclipse-study .case-section > .eyebrow {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.eclipse-study .case-section-heading {
+  grid-column: 1;
+  margin: 0;
+  max-width: 100%;
+}
+
+.eclipse-study .case-section-heading h2 {
+  margin-top: 0;
+}
+
+.eclipse-study .case-section > .case-text {
+  grid-column: 2;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* Architecture and other full-width elements */
+
+.eclipse-study .eclipse-architecture,
+.eclipse-study .eclipse-grid,
+.eclipse-study > .case-section > .tag-list,
+.eclipse-study > .case-section > .section-note {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+/* ========================================
+   BEFORE & AFTER
+======================================== */
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.comparison-item {
+  min-width: 0;
+}
+
+.comparison-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.comparison-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.comparison-index {
+  font-family: var(--font-mono);
+  color: var(--accent);
+  font-size: 0.75rem;
+}
+
+.comparison-heading h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.comparison-label.highlight {
+  color: var(--accent);
+}
+
+.video-frame {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #111;
+  border-radius: 4px;
+  aspect-ratio: 16 / 9;
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.comparison-description {
+  margin-top: 1rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   OUTCOME
+======================================== */
+
+.outcome-section h2 {
+  max-width: 800px;
+  margin: 1.5rem 0;
+}
+
+.outcome-section h2 span {
+  display: block;
+  color: var(--accent);
+}
+
+.outcome-description {
+  max-width: 650px;
+  line-height: 1.9;
+  color: var(--text-muted);
+}
+
+.outcome-note {
+  max-width: 650px;
+  margin-top: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+}
+
+/* ========================================
+   PROJECT LINKS
+======================================== */
+
+.case-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 3rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.case-links h2 {
+  margin-top: 0.75rem;
+}
+
+.next-project {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 4rem 0 5rem;
+  border-top: 1px solid var(--border);
+}
+
+.next-project h2 {
+  margin: 1rem 0;
+}
+
+.next-project p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* ========================================
+   BUILD YOUR FUTURE
+======================================== */
+
+.byf-video-frame {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #111;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  aspect-ratio: 16 / 9;
+}
+
+.byf-video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.byf-tech-tags {
+  margin-top: 2rem;
+}
+
+/* ========================================
+   A BIG BUNCH OF CODES
+======================================== */
+
+.code-collection {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.code-category {
+  padding: 2rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 4px;
+  transition: border-color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.code-category:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.code-category-heading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.code-category-heading h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.code-category > p {
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+.code-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.code-examples span {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+}
+
+.python-section h2 {
+  margin: 1.5rem 0;
+}
+
+.python-section h2 span {
+  display: block;
+  color: var(--accent);
+}
+
+.python-note {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+/* ========================================
+   ECLIPSE — IMPLEMENTATION CARDS
+======================================== */
+
+.eclipse-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.eclipse-card {
+  min-width: 0;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 4px;
+  transition: border-color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.eclipse-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.eclipse-card .card-index {
+  display: block;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--accent);
+}
+
+.eclipse-card h3 {
+  margin: 0 0 0.8rem;
+  font-size: 1.05rem;
+}
+
+.eclipse-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+/* ========================================
+   ECLIPSE — ARCHITECTURE
+======================================== */
+
+.eclipse-architecture {
+  width: 100%;
+  margin: 1rem 0;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.eclipse-architecture .eyebrow {
+  margin-bottom: 1.5rem;
+}
+
+.eclipse-architecture p:last-child {
+  margin-bottom: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+/* ========================================
+   ECLIPSE — FOOTER
+======================================== */
+
+.eclipse-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 3rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.eclipse-footer .back-link {
+  margin: 0;
+}
+
+/* ========================================
+   RESPONSIVE — TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+
+  .case-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .comparison-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .case-links,
+  .next-project {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .code-collection {
+    grid-template-columns: 1fr;
+  }
+
+  .code-category {
+    padding: 1.5rem;
+  }
+
+  /* Eclipse */
+
+  .eclipse-study .case-section {
+    grid-template-columns: 1fr;
+    row-gap: 1.5rem;
+    padding: 3.5rem 0;
+  }
+
+  .eclipse-study .case-section > .eyebrow,
+  .eclipse-study .case-section-heading,
+  .eclipse-study .case-section > .case-text,
+  .eclipse-study .eclipse-architecture,
+  .eclipse-study .eclipse-grid,
+  .eclipse-study > .case-section > .tag-list,
+  .eclipse-study > .case-section > .section-note {
+    grid-column: 1;
+  }
+
+  .eclipse-study .case-section-heading {
+    margin-bottom: 0;
+  }
+
+  .eclipse-study .case-section > .case-text {
+    max-width: 100%;
+  }
+
+  .eclipse-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .eclipse-card {
+    padding: 1.5rem;
+  }
+
+  .eclipse-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* ========================================
+   RESPONSIVE — MOBILE
+======================================== */
+
+@media (max-width: 700px) {
+
+  .case-hero {
+    padding: 2rem 0 3rem;
+  }
+
+  .back-link {
+    margin-bottom: 3rem;
+  }
+
+  .case-hero h1 {
+    font-size: clamp(3rem, 13vw, 5rem);
+  }
+
+  .case-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .case-section {
+    padding: 3.5rem 0;
+  }
+
+  .case-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+    margin-top: 3rem;
+  }
+
+  .case-text {
+    margin-left: 0;
+  }
+
+  .case-text p {
+    font-size: 0.85rem;
+  }
+
+  .eclipse-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eclipse-architecture {
+    padding: 2rem 1rem;
+  }
+
+  .eclipse-footer {
+    gap: 1.5rem;
+  }
+
+  .python-note {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .eclipse-card,
+  .code-category {
+    transition: none;
+  }
+
+  .eclipse-card:hover,
+  .code-category:hover {
+    transform: none;
+  }
+}
+
+
+/* ========================================
+   CASE STUDY — GLOBAL CONTAINER FIX
+======================================== */
+
+main.case-study {
+    width: min(calc(100% - 64px), 1120px);
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    min-width: 0;
+}
+
+/* Prevent children from exceeding container */
+.case-study > * {
+    min-width: 0;
+}
+
+@media (max-width: 700px) {
+    main.case-study {
+        width: calc(100% - 36px);
+    }
+}
