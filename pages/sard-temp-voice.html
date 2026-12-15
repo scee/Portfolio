@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,6 +8,8 @@
   <meta
     name="description"
     content="SARD TempVoice — an academic project combining physical sensor acquisition, voice recognition and structured environmental data recording."
+    data-en="SARD TempVoice — an academic project combining physical sensor acquisition, voice recognition and structured environmental data recording."
+    data-pt="SARD TempVoice — um projeto académico que combina aquisição de sensores físicos, reconhecimento de voz e registo estruturado de dados ambientais."
   >
 
   <title>SARD TempVoice — Ericleiton Mendes</title>
@@ -32,10 +33,11 @@
   <!-- Project styles -->
   <link rel="stylesheet" href="../styles/sard-temp-voice.css">
 
+  <script src="../scripts/main.js" defer></script>
 
   <link rel="icon" type="image/svg+xml" href="../media/favicon.svg">
 
-  
+
 </head>
 
 <body>
@@ -48,15 +50,32 @@
 
     <section class="case-hero sard-hero">
 
-      <a href="data-intelligence.html" class="back-link">
-        ← BACK TO DATA &amp; INTELLIGENCE
-      </a>
+      <div class="case-topbar">
+        <a href="data-intelligence.html" class="back-link" data-en="← BACK TO DATA &amp; INTELLIGENCE" data-pt="← VOLTAR A DADOS &amp; INTELIGÊNCIA">
+          ← BACK TO DATA &amp; INTELLIGENCE
+        </a>
 
-      <p class="eyebrow">ACADEMIC PROJECT / SARD</p>
+        <div
+          class="language-switch"
+          aria-label="Page language"
+          data-en-aria="Page language"
+          data-pt-aria="Idioma da página"
+        >
+          <button type="button" class="language-button active" data-language="en" aria-pressed="true">EN</button>
+          <span>/</span>
+          <button type="button" class="language-button" data-language="pt" aria-pressed="false">PT</button>
+        </div>
+      </div>
+
+      <p class="eyebrow" data-en="ACADEMIC PROJECT / SARD" data-pt="PROJETO ACADÉMICO / SARD">ACADEMIC PROJECT / SARD</p>
 
       <h1>SARD Temp<span>Voice.</span></h1>
 
-      <p class="case-subtitle">
+      <p
+        class="case-subtitle"
+        data-en="Connecting physical sensor data with human input through voice recognition & building a modular system for acquiring and recording environmental information."
+        data-pt="Ligar dados de sensores físicos a entradas humanas através de reconhecimento de voz e construir um sistema modular para adquirir e registar informação ambiental."
+      >
         Connecting physical sensor data with human input through
         voice recognition & building a modular system for acquiring
         and recording environmental information.
@@ -65,22 +84,22 @@
       <div class="case-meta">
 
         <div>
-          <span class="meta-label">PROJECT TYPE</span>
-          <span>Academic Project</span>
+          <span class="meta-label" data-en="PROJECT TYPE" data-pt="TIPO DE PROJETO">PROJECT TYPE</span>
+          <span data-en="Academic Project" data-pt="Projeto Académico">Academic Project</span>
         </div>
 
         <div>
-          <span class="meta-label">COURSE</span>
-          <span>Data Acquisition &amp; Recording Systems</span>
+          <span class="meta-label" data-en="COURSE" data-pt="UNIDADE CURRICULAR">COURSE</span>
+          <span data-en="Data Acquisition &amp; Recording Systems" data-pt="Sistemas de Aquisição e Registo de Dados">Data Acquisition &amp; Recording Systems</span>
         </div>
 
         <div>
-          <span class="meta-label">MAIN FOCUS</span>
-          <span>Hardware · Data Acquisition</span>
+          <span class="meta-label" data-en="MAIN FOCUS" data-pt="FOCO PRINCIPAL">MAIN FOCUS</span>
+          <span data-en="Hardware · Data Acquisition" data-pt="Hardware · Aquisição de Dados">Hardware · Data Acquisition</span>
         </div>
 
         <div>
-          <span class="meta-label">TECHNOLOGIES</span>
+          <span class="meta-label" data-en="TECHNOLOGIES" data-pt="TECNOLOGIAS">TECHNOLOGIES</span>
           <span>Arduino · Python · SQLite</span>
         </div>
 
@@ -95,15 +114,18 @@
 
     <section class="case-section">
 
-      <p class="eyebrow">01 / PROJECT OVERVIEW</p>
+      <p class="eyebrow" data-en="01 / PROJECT OVERVIEW" data-pt="01 / VISÃO GERAL DO PROJETO">01 / PROJECT OVERVIEW</p>
 
       <div class="case-section-heading">
-        <h2>Two sources. One structured record.</h2>
+        <h2 data-en="Two sources. One structured record." data-pt="Duas fontes. Um registo estruturado.">Two sources. One structured record.</h2>
       </div>
 
       <div class="case-text">
 
-        <p>
+        <p
+          data-en="SARD TempVoice was developed as an academic exercise in Data Acquisition and Recording Systems. The objective was to build a modular system capable of collecting information from physical sensors, capturing human input through voice recognition and storing the resulting data in a structured format."
+          data-pt="O SARD TempVoice foi desenvolvido como um trabalho académico em Sistemas de Aquisição e Registo de Dados. O objetivo era construir um sistema modular capaz de recolher informação de sensores físicos, captar entradas humanas através de reconhecimento de voz e armazenar os dados resultantes num formato estruturado."
+        >
           SARD TempVoice was developed as an academic exercise in
           Data Acquisition and Recording Systems. The objective was
           to build a modular system capable of collecting information
@@ -112,13 +134,19 @@
           format.
         </p>
 
-        <p>
+        <p
+          data-en="The system combines temperature and humidity measurements from an SHT30 sensor with a spoken description of the weather conditions provided by the user."
+          data-pt="O sistema combina medições de temperatura e humidade de um sensor SHT30 com uma descrição falada das condições meteorológicas fornecida pelo utilizador."
+        >
           The system combines temperature and humidity measurements
           from an SHT30 sensor with a spoken description of the
           weather conditions provided by the user.
         </p>
 
-        <p>
+        <p
+          data-en="Both sources are brought together in timestamped records, creating a dataset that can be used for subsequent analysis."
+          data-pt="Ambas as fontes são reunidas em registos com marca temporal, criando um conjunto de dados pronto para análise posterior."
+        >
           Both sources are brought together in timestamped records,
           creating a dataset that can be used for subsequent analysis.
         </p>
@@ -129,11 +157,14 @@
 
         <article class="sard-overview-card">
 
-          <span class="card-index">01 / PHYSICAL INPUT</span>
+          <span class="card-index" data-en="01 / PHYSICAL INPUT" data-pt="01 / ENTRADA FÍSICA">01 / PHYSICAL INPUT</span>
 
-          <h3>Sensor acquisition</h3>
+          <h3 data-en="Sensor acquisition" data-pt="Aquisição por sensor">Sensor acquisition</h3>
 
-          <p>
+          <p
+            data-en="Automatic temperature and humidity readings collected through the SHT30 sensor."
+            data-pt="Leituras automáticas de temperatura e humidade recolhidas através do sensor SHT30."
+          >
             Automatic temperature and humidity readings collected
             through the SHT30 sensor.
           </p>
@@ -142,11 +173,14 @@
 
         <article class="sard-overview-card">
 
-          <span class="card-index">02 / HUMAN INPUT</span>
+          <span class="card-index" data-en="02 / HUMAN INPUT" data-pt="02 / ENTRADA HUMANA">02 / HUMAN INPUT</span>
 
-          <h3>Voice recognition</h3>
+          <h3 data-en="Voice recognition" data-pt="Reconhecimento de voz">Voice recognition</h3>
 
-          <p>
+          <p
+            data-en="Spoken weather descriptions converted into text and checked against a predefined list of conditions."
+            data-pt="Descrições meteorológicas faladas convertidas em texto e validadas contra uma lista predefinida de condições."
+          >
             Spoken weather descriptions converted into text
             and checked against a predefined list of conditions.
           </p>
@@ -155,11 +189,14 @@
 
         <article class="sard-overview-card">
 
-          <span class="card-index">03 / DATA STORAGE</span>
+          <span class="card-index" data-en="03 / DATA STORAGE" data-pt="03 / ARMAZENAMENTO DE DADOS">03 / DATA STORAGE</span>
 
-          <h3>Structured records</h3>
+          <h3 data-en="Structured records" data-pt="Registos estruturados">Structured records</h3>
 
-          <p>
+          <p
+            data-en="Sensor measurements, weather descriptions and timestamps stored in a CSV file for later processing."
+            data-pt="Medições dos sensores, descrições do tempo e marcas temporais guardadas num ficheiro CSV para processamento posterior."
+          >
             Sensor measurements, weather descriptions and timestamps
             stored in a CSV file for later processing.
           </p>
@@ -177,15 +214,18 @@
 
     <section class="case-section">
 
-      <p class="eyebrow">02 / SYSTEM ARCHITECTURE</p>
+      <p class="eyebrow" data-en="02 / SYSTEM ARCHITECTURE" data-pt="02 / ARQUITETURA DO SISTEMA">02 / SYSTEM ARCHITECTURE</p>
 
       <div class="case-section-heading">
-        <h2>From the physical world to a dataset.</h2>
+        <h2 data-en="From the physical world to a dataset." data-pt="Do mundo físico para um conjunto de dados.">From the physical world to a dataset.</h2>
       </div>
 
       <div class="case-text">
 
-        <p>
+        <p
+          data-en="The system separates the hardware acquisition layer from the Python processing and storage components. This modular approach allows each part to handle a specific responsibility."
+          data-pt="O sistema separa a camada de aquisição em hardware dos componentes de processamento e armazenamento em Python. Esta abordagem modular permite que cada parte assuma uma responsabilidade específica."
+        >
           The system separates the hardware acquisition layer from
           the Python processing and storage components.
           This modular approach allows each part to handle a specific
@@ -200,16 +240,16 @@
 
           <span class="sard-flow-index">01</span>
 
-          <h3>SHT30 Sensor</h3>
+          <h3 data-en="SHT30 Sensor" data-pt="Sensor SHT30">SHT30 Sensor</h3>
 
-          <p>Temperature &amp; humidity</p>
+          <p data-en="Temperature &amp; humidity" data-pt="Temperatura &amp; humidade">Temperature &amp; humidity</p>
 
-          <span class="sard-flow-tech">PHYSICAL ACQUISITION</span>
+          <span class="sard-flow-tech" data-en="PHYSICAL ACQUISITION" data-pt="AQUISIÇÃO FÍSICA">PHYSICAL ACQUISITION</span>
 
         </div>
 
         <div class="sard-flow-connector">
-          <span>↓ SERIAL / 115200 BAUD</span>
+          <span data-en="↓ SERIAL / 115200 BAUD" data-pt="↓ SÉRIE / 115200 BAUD">↓ SERIAL / 115200 BAUD</span>
         </div>
 
         <div class="sard-flow-node">
@@ -218,39 +258,39 @@
 
           <h3>Arduino</h3>
 
-          <p>Reads and transmits sensor measurements</p>
+          <p data-en="Reads and transmits sensor measurements" data-pt="Lê e transmite medições do sensor">Reads and transmits sensor measurements</p>
 
-          <span class="sard-flow-tech">HARDWARE INTERFACE</span>
+          <span class="sard-flow-tech" data-en="HARDWARE INTERFACE" data-pt="INTERFACE DE HARDWARE">HARDWARE INTERFACE</span>
 
         </div>
 
         <div class="sard-flow-connector">
-          <span>↓ PYTHON SERIAL INPUT</span>
+          <span data-en="↓ PYTHON SERIAL INPUT" data-pt="↓ ENTRADA SÉRIE EM PYTHON">↓ PYTHON SERIAL INPUT</span>
         </div>
 
         <div class="sard-flow-node sard-flow-main">
 
           <span class="sard-flow-index">03</span>
 
-          <h3>Python Application</h3>
+          <h3 data-en="Python Application" data-pt="Aplicação Python">Python Application</h3>
 
-          <p>Coordinates acquisition, recognition and recording</p>
+          <p data-en="Coordinates acquisition, recognition and recording" data-pt="Coordena aquisição, reconhecimento e registo">Coordinates acquisition, recognition and recording</p>
 
-          <span class="sard-flow-tech">PROCESSING &amp; ORCHESTRATION</span>
+          <span class="sard-flow-tech" data-en="PROCESSING &amp; ORCHESTRATION" data-pt="PROCESSAMENTO &amp; ORQUESTRAÇÃO">PROCESSING &amp; ORCHESTRATION</span>
 
           <div class="sard-flow-branches">
 
             <div class="sard-flow-branch">
 
-              <strong>Sensor data</strong>
-              <span>Temperature &amp; humidity</span>
+              <strong data-en="Sensor data" data-pt="Dados do sensor">Sensor data</strong>
+              <span data-en="Temperature &amp; humidity" data-pt="Temperatura &amp; humidade">Temperature &amp; humidity</span>
 
             </div>
 
             <div class="sard-flow-branch">
 
-              <strong>Voice input</strong>
-              <span>Weather condition</span>
+              <strong data-en="Voice input" data-pt="Entrada de voz">Voice input</strong>
+              <span data-en="Weather condition" data-pt="Estado do tempo">Weather condition</span>
 
             </div>
 
@@ -259,40 +299,44 @@
         </div>
 
         <div class="sard-flow-connector">
-          <span>↓ STRUCTURED RECORD</span>
+          <span data-en="↓ STRUCTURED RECORD" data-pt="↓ REGISTO ESTRUTURADO">↓ STRUCTURED RECORD</span>
         </div>
 
         <div class="sard-flow-node">
 
           <span class="sard-flow-index">04</span>
 
-          <h3>CSV Storage</h3>
+          <h3 data-en="CSV Storage" data-pt="Armazenamento CSV">CSV Storage</h3>
 
-          <p>Timestamped environmental records</p>
+          <p data-en="Timestamped environmental records" data-pt="Registos ambientais com marca temporal">Timestamped environmental records</p>
 
-          <span class="sard-flow-tech">DATA PERSISTENCE</span>
+          <span class="sard-flow-tech" data-en="DATA PERSISTENCE" data-pt="PERSISTÊNCIA DE DADOS">DATA PERSISTENCE</span>
 
         </div>
 
         <div class="sard-flow-connector">
-          <span>↓ OPTIONAL IMPORT</span>
+          <span data-en="↓ OPTIONAL IMPORT" data-pt="↓ IMPORTAÇÃO OPCIONAL">↓ OPTIONAL IMPORT</span>
         </div>
 
         <div class="sard-flow-node sard-flow-destination">
 
           <span class="sard-flow-index">05</span>
 
-          <h3>SQLite Database</h3>
+          <h3 data-en="SQLite Database" data-pt="Base de Dados SQLite">SQLite Database</h3>
 
-          <p>Structured database import for further use</p>
+          <p data-en="Structured database import for further use" data-pt="Importação estruturada em base de dados para uso futuro">Structured database import for further use</p>
 
-          <span class="sard-flow-tech">DATABASE STORAGE</span>
+          <span class="sard-flow-tech" data-en="DATABASE STORAGE" data-pt="ARMAZENAMENTO EM BASE DE DADOS">DATABASE STORAGE</span>
 
         </div>
 
       </div>
 
-      <p class="section-note sard-diagram-note">
+      <p
+        class="section-note sard-diagram-note"
+        data-en="Simplified representation of the implemented data flow. SQLite import is handled by a separate Python script."
+        data-pt="Representação simplificada do fluxo de dados implementado. A importação para SQLite é efetuada por um script Python separado."
+      >
         Simplified representation of the implemented data flow.
         SQLite import is handled by a separate Python script.
       </p>
@@ -306,22 +350,28 @@
 
     <section class="case-section">
 
-      <p class="eyebrow">03 / HARDWARE ACQUISITION</p>
+      <p class="eyebrow" data-en="03 / HARDWARE ACQUISITION" data-pt="03 / AQUISIÇÃO EM HARDWARE">03 / HARDWARE ACQUISITION</p>
 
       <div class="case-section-heading">
-        <h2>Measuring environmental conditions.</h2>
+        <h2 data-en="Measuring environmental conditions." data-pt="Medir condições ambientais.">Measuring environmental conditions.</h2>
       </div>
 
       <div class="case-text">
 
-        <p>
+        <p
+          data-en="The hardware component uses an SHT30 temperature and humidity sensor connected to an Arduino-based setup. The microcontroller reads the sensor and transmits the measurements over serial communication."
+          data-pt="A componente de hardware utiliza um sensor de temperatura e humidade SHT30 ligado a uma montagem baseada em Arduino. O microcontrolador lê o sensor e transmite as medições por comunicação série."
+        >
           The hardware component uses an SHT30 temperature and
           humidity sensor connected to an Arduino-based setup.
           The microcontroller reads the sensor and transmits the
           measurements over serial communication.
         </p>
 
-        <p>
+        <p
+          data-en="The transmitted message follows a simple structured format, allowing the Python application to identify and extract the temperature and humidity values."
+          data-pt="A mensagem transmitida segue um formato estruturado simples, permitindo à aplicação Python identificar e extrair os valores de temperatura e humidade."
+        >
           The transmitted message follows a simple structured
           format, allowing the Python application to identify
           and extract the temperature and humidity values.
@@ -339,7 +389,7 @@
             loading="lazy"
           >
 
-          <span>PROJECT DIAGRAM / REPOSITORY</span>
+          <span data-en="PROJECT DIAGRAM / REPOSITORY" data-pt="DIAGRAMA DO PROJETO / REPOSITÓRIO">PROJECT DIAGRAM / REPOSITORY</span>
 
         </div>
 
@@ -349,23 +399,23 @@
 
             <span class="sard-detail-label">SENSOR</span>
             <strong>SHT30</strong>
-            <p>Temperature and relative humidity</p>
+            <p data-en="Temperature and relative humidity" data-pt="Temperatura e humidade relativa">Temperature and relative humidity</p>
 
           </div>
 
           <div class="sard-detail">
 
-            <span class="sard-detail-label">COMMUNICATION</span>
-            <strong>Serial</strong>
-            <p>115200 baud rate</p>
+            <span class="sard-detail-label" data-en="COMMUNICATION" data-pt="COMUNICAÇÃO">COMMUNICATION</span>
+            <strong data-en="Serial" data-pt="Série">Serial</strong>
+            <p data-en="115200 baud rate" data-pt="Taxa de 115200 baud">115200 baud rate</p>
 
           </div>
 
           <div class="sard-detail">
 
-            <span class="sard-detail-label">OUTPUT FORMAT</span>
-            <strong>Structured message</strong>
-            <p>FF; temperature; humidity</p>
+            <span class="sard-detail-label" data-en="OUTPUT FORMAT" data-pt="FORMATO DE SAÍDA">OUTPUT FORMAT</span>
+            <strong data-en="Structured message" data-pt="Mensagem estruturada">Structured message</strong>
+            <p data-en="FF; temperature; humidity" data-pt="FF; temperatura; humidade">FF; temperature; humidity</p>
 
           </div>
 
@@ -382,27 +432,36 @@
 
     <section class="case-section">
 
-      <p class="eyebrow">04 / VOICE RECOGNITION</p>
+      <p class="eyebrow" data-en="04 / VOICE RECOGNITION" data-pt="04 / RECONHECIMENTO DE VOZ">04 / VOICE RECOGNITION</p>
 
       <div class="case-section-heading">
-        <h2>Giving environmental data a human input.</h2>
+        <h2 data-en="Giving environmental data a human input." data-pt="Dar aos dados ambientais uma entrada humana.">Giving environmental data a human input.</h2>
       </div>
 
       <div class="case-text">
 
-        <p>
+        <p
+          data-en="In addition to automatically acquired measurements, the system asks the user to verbally describe the current weather conditions."
+          data-pt="Para além das medições adquiridas automaticamente, o sistema pede ao utilizador que descreva verbalmente as condições meteorológicas atuais."
+        >
           In addition to automatically acquired measurements,
           the system asks the user to verbally describe the
           current weather conditions.
         </p>
 
-        <p>
+        <p
+          data-en="The Python implementation uses the SpeechRecognition library with Google's speech recognition service, configured for Portuguese from Portugal (pt-PT)."
+          data-pt="A implementação em Python utiliza a biblioteca SpeechRecognition com o serviço de reconhecimento de fala da Google, configurado para Português de Portugal (pt-PT)."
+        >
           The Python implementation uses the SpeechRecognition
           library with Google's speech recognition service,
           configured for Portuguese from Portugal (pt-PT).
         </p>
 
-        <p>
+        <p
+          data-en="Recognised speech is checked against a predefined vocabulary of weather conditions. When recognition fails or the result is not recognised as a valid condition, the application requests another attempt."
+          data-pt="A fala reconhecida é validada contra um vocabulário predefinido de condições meteorológicas. Quando o reconhecimento falha ou o resultado não corresponde a uma condição válida, a aplicação solicita uma nova tentativa."
+        >
           Recognised speech is checked against a predefined
           vocabulary of weather conditions. When recognition
           fails or the result is not recognised as a valid
@@ -417,7 +476,7 @@
 
           <span class="sard-live-indicator"></span>
 
-          <span>VOICE INPUT / PT-PT</span>
+          <span data-en="VOICE INPUT / PT-PT" data-pt="ENTRADA DE VOZ / PT-PT">VOICE INPUT / PT-PT</span>
 
         </div>
 
@@ -439,7 +498,11 @@
 
         </div>
 
-        <p class="sard-voice-footnote">
+        <p
+          class="sard-voice-footnote"
+          data-en="Examples of conditions defined in the recognition vocabulary."
+          data-pt="Exemplos de condições definidas no vocabulário de reconhecimento."
+        >
           Examples of conditions defined in the recognition vocabulary.
         </p>
 
@@ -454,21 +517,27 @@
 
     <section class="case-section">
 
-      <p class="eyebrow">05 / DATA RECORDING</p>
+      <p class="eyebrow" data-en="05 / DATA RECORDING" data-pt="05 / REGISTO DE DADOS">05 / DATA RECORDING</p>
 
       <div class="case-section-heading">
-        <h2>Turning inputs into structured records.</h2>
+        <h2 data-en="Turning inputs into structured records." data-pt="Transformar entradas em registos estruturados.">Turning inputs into structured records.</h2>
       </div>
 
       <div class="case-text">
 
-        <p>
+        <p
+          data-en="Once the sensor measurements and the spoken weather condition have been collected, the application combines them into a single record."
+          data-pt="Depois de recolhidas as medições do sensor e a condição meteorológica falada, a aplicação combina-as num único registo."
+        >
           Once the sensor measurements and the spoken weather
           condition have been collected, the application combines
           them into a single record.
         </p>
 
-        <p>
+        <p
+          data-en="Each entry includes a timestamp, temperature, humidity and the recognised weather condition. The CSV structure also includes a pressure field, although pressure acquisition is not implemented in the current hardware configuration."
+          data-pt="Cada entrada inclui marca temporal, temperatura, humidade e a condição meteorológica reconhecida. A estrutura CSV inclui também um campo de pressão, embora a aquisição de pressão não esteja implementada na configuração atual de hardware."
+        >
           Each entry includes a timestamp, temperature, humidity
           and the recognised weather condition. The CSV structure
           also includes a pressure field, although pressure
@@ -487,7 +556,7 @@
             <strong>registos.csv</strong>
           </div>
 
-          <span>DATA SAMPLE</span>
+          <span data-en="DATA SAMPLE" data-pt="AMOSTRA DE DADOS">DATA SAMPLE</span>
 
         </div>
 
@@ -497,10 +566,10 @@
 
             <thead>
               <tr>
-                <th>Timestamp</th>
+                <th data-en="Timestamp" data-pt="Data/Hora">Timestamp</th>
                 <th>Temp. (°C)</th>
-                <th>Humidity (%)</th>
-                <th>Condition</th>
+                <th data-en="Humidity (%)" data-pt="Humidade (%)">Humidity (%)</th>
+                <th data-en="Condition" data-pt="Condição">Condition</th>
               </tr>
             </thead>
 
@@ -510,35 +579,35 @@
                 <td>2026-01-12 16:12:38</td>
                 <td>21.97</td>
                 <td>69.17</td>
-                <td><span class="sard-condition">Fog</span></td>
+                <td><span class="sard-condition" data-en="Fog" data-pt="Nevoeiro">Fog</span></td>
               </tr>
 
               <tr>
                 <td>2026-01-12 16:12:43</td>
                 <td>22.00</td>
                 <td>69.17</td>
-                <td><span class="sard-condition">Clear sky</span></td>
+                <td><span class="sard-condition" data-en="Clear sky" data-pt="Céu limpo">Clear sky</span></td>
               </tr>
 
               <tr>
                 <td>2026-01-12 16:12:48</td>
                 <td>21.99</td>
                 <td>69.19</td>
-                <td><span class="sard-condition">Rain</span></td>
+                <td><span class="sard-condition" data-en="Rain" data-pt="Chuva">Rain</span></td>
               </tr>
 
               <tr>
                 <td>2026-01-12 16:13:56</td>
                 <td>22.08</td>
                 <td>69.07</td>
-                <td><span class="sard-condition">Hail</span></td>
+                <td><span class="sard-condition" data-en="Hail" data-pt="Granizo">Hail</span></td>
               </tr>
 
               <tr>
                 <td>2026-01-12 16:14:13</td>
                 <td>22.11</td>
                 <td>69.10</td>
-                <td><span class="sard-condition">Wind</span></td>
+                <td><span class="sard-condition" data-en="Wind" data-pt="Vento">Wind</span></td>
               </tr>
 
             </tbody>
@@ -547,7 +616,11 @@
 
         </div>
 
-        <p class="sard-data-caption">
+        <p
+          class="sard-data-caption"
+          data-en="Sample records from the repository dataset. Weather labels translated for presentation."
+          data-pt="Registos de exemplo do conjunto de dados do repositório."
+        >
           Sample records from the repository dataset.
           Weather labels translated for presentation.
         </p>
@@ -559,13 +632,13 @@
         <div>
           <span class="sard-storage-index">01</span>
           <strong>CSV</strong>
-          <p>Primary record storage</p>
+          <p data-en="Primary record storage" data-pt="Armazenamento principal de registos">Primary record storage</p>
         </div>
 
         <div>
           <span class="sard-storage-index">02</span>
           <strong>SQLite</strong>
-          <p>Separate CSV-to-database import script</p>
+          <p data-en="Separate CSV-to-database import script" data-pt="Script separado de importação de CSV para base de dados">Separate CSV-to-database import script</p>
         </div>
 
       </div>
@@ -579,15 +652,18 @@
 
     <section class="case-section">
 
-      <p class="eyebrow">06 / IMPLEMENTATION</p>
+      <p class="eyebrow" data-en="06 / IMPLEMENTATION" data-pt="06 / IMPLEMENTAÇÃO">06 / IMPLEMENTATION</p>
 
       <div class="case-section-heading">
-        <h2>Modular by responsibility.</h2>
+        <h2 data-en="Modular by responsibility." data-pt="Modular por responsabilidade.">Modular by responsibility.</h2>
       </div>
 
       <div class="case-text">
 
-        <p>
+        <p
+          data-en="The Python implementation separates the main tasks into individual modules. The application coordinates the workflow, while dedicated scripts handle sensor input, speech recognition and data persistence."
+          data-pt="A implementação em Python separa as tarefas principais em módulos individuais. A aplicação coordena o fluxo de trabalho, enquanto scripts dedicados tratam da leitura do sensor, do reconhecimento de voz e da persistência dos dados."
+        >
           The Python implementation separates the main tasks
           into individual modules. The application coordinates
           the workflow, while dedicated scripts handle sensor
@@ -604,7 +680,10 @@
 
           <h3>app.py</h3>
 
-          <p>
+          <p
+            data-en="Main application loop. Coordinates sensor readings, voice input and record creation."
+            data-pt="Ciclo principal da aplicação. Coordena leituras do sensor, entrada de voz e criação de registos."
+          >
             Main application loop. Coordinates sensor readings,
             voice input and record creation.
           </p>
@@ -617,7 +696,10 @@
 
           <h3>read_data.py</h3>
 
-          <p>
+          <p
+            data-en="Handles serial communication and filters incoming sensor messages."
+            data-pt="Gere a comunicação série e filtra as mensagens recebidas do sensor."
+          >
             Handles serial communication and filters incoming
             sensor messages.
           </p>
@@ -630,7 +712,10 @@
 
           <h3>voice_recognition.py</h3>
 
-          <p>
+          <p
+            data-en="Captures microphone input, performs speech recognition and checks the recognised weather condition."
+            data-pt="Capta o áudio do microfone, realiza o reconhecimento de voz e valida a condição meteorológica reconhecida."
+          >
             Captures microphone input, performs speech recognition
             and checks the recognised weather condition.
           </p>
@@ -643,7 +728,10 @@
 
           <h3>update_file.py</h3>
 
-          <p>
+          <p
+            data-en="Initialises the CSV file and appends timestamped records."
+            data-pt="Inicializa o ficheiro CSV e adiciona registos com marca temporal."
+          >
             Initialises the CSV file and appends timestamped
             records.
           </p>
@@ -656,7 +744,10 @@
 
           <h3>csv_to_bd.py</h3>
 
-          <p>
+          <p
+            data-en="Provides a separate workflow to import CSV records into an SQLite database."
+            data-pt="Fornece um fluxo separado para importar registos CSV para uma base de dados SQLite."
+          >
             Provides a separate workflow to import CSV records
             into an SQLite database.
           </p>
@@ -674,15 +765,18 @@
 
     <section class="case-section">
 
-      <p class="eyebrow">07 / REFLECTION</p>
+      <p class="eyebrow" data-en="07 / REFLECTION" data-pt="07 / REFLEXÃO">07 / REFLECTION</p>
 
       <div class="case-section-heading">
-        <h2>Integrating hardware, software and interaction.</h2>
+        <h2 data-en="Integrating hardware, software and interaction." data-pt="Integrar hardware, software e interação.">Integrating hardware, software and interaction.</h2>
       </div>
 
       <div class="case-text">
 
-        <p>
+        <p
+          data-en="This project provided practical experience in connecting physical sensors with software-based data processing. It required working across different layers of a system: hardware communication, input capture, validation, data formatting and persistence."
+          data-pt="Este projeto proporcionou experiência prática na ligação entre sensores físicos e processamento de dados em software. Exigiu trabalhar em diferentes camadas de um sistema: comunicação com hardware, captura de entradas, validação, formatação de dados e persistência."
+        >
           This project provided practical experience in connecting
           physical sensors with software-based data processing.
           It required working across different layers of a system:
@@ -690,14 +784,20 @@
           data formatting and persistence.
         </p>
 
-        <p>
+        <p
+          data-en="One of the most interesting aspects was combining automatic measurements with information supplied by a user, turning two different types of input into a shared data structure."
+          data-pt="Um dos aspetos mais interessantes foi combinar medições automáticas com informação fornecida por um utilizador, transformando dois tipos distintos de entrada numa estrutura de dados partilhada."
+        >
           One of the most interesting aspects was combining
           automatic measurements with information supplied
           by a user, turning two different types of input
           into a shared data structure.
         </p>
 
-        <p>
+        <p
+          data-en="It also reinforced the importance of modular design: separating acquisition, processing and storage makes the system easier to understand and extend."
+          data-pt="Reforçou também a importância do design modular: separar aquisição, processamento e armazenamento torna o sistema mais fácil de compreender e expandir."
+        >
           It also reinforced the importance of modular design:
           separating acquisition, processing and storage makes
           the system easier to understand and extend.
@@ -714,14 +814,17 @@
 
     <section class="case-section sard-final-section">
 
-      <p class="eyebrow">PROJECT DETAILS</p>
+      <p class="eyebrow" data-en="PROJECT DETAILS" data-pt="DETALHES DO PROJETO">PROJECT DETAILS</p>
 
       <div class="sard-final-content">
 
         <div>
-          <h2>Built through experimentation.</h2>
+          <h2 data-en="Built through experimentation." data-pt="Construído através da experimentação.">Built through experimentation.</h2>
 
-          <p>
+          <p
+            data-en="An academic exploration of sensor acquisition, voice interaction and structured environmental data."
+            data-pt="Uma exploração académica de aquisição por sensores, interação por voz e dados ambientais estruturados."
+          >
             An academic exploration of sensor acquisition,
             voice interaction and structured environmental data.
           </p>
@@ -734,6 +837,8 @@
             target="_blank"
             rel="noopener noreferrer"
             class="project-cta"
+            data-en="VIEW SOURCE CODE ↗"
+            data-pt="VER CÓDIGO-FONTE ↗"
           >
             VIEW SOURCE CODE ↗
           </a>
@@ -743,6 +848,8 @@
             target="_blank"
             rel="noopener noreferrer"
             class="project-cta"
+            data-en="VIEW PROJECT REPORT ↗"
+            data-pt="VER RELATÓRIO DO PROJETO ↗"
           >
             VIEW PROJECT REPORT ↗
           </a>
@@ -760,11 +867,11 @@
 
     <section class="sard-footer">
 
-      <a href="data-intelligence.html" class="back-link">
+      <a href="data-intelligence.html" class="back-link" data-en="← BACK TO DATA &amp; INTELLIGENCE" data-pt="← VOLTAR A DADOS &amp; INTELIGÊNCIA">
         ← BACK TO DATA &amp; INTELLIGENCE
       </a>
 
-      <a href="../index.html" class="back-link">
+      <a href="../index.html" class="back-link" data-en="BACK TO PORTFOLIO ↑" data-pt="VOLTAR AO PORTEFÓLIO ↑">
         BACK TO PORTFOLIO ↑
       </a>
 

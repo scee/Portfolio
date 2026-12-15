@@ -1,8 +1,11 @@
 @media (max-width: 700px) {
   .page-shell { width: min(100% - 36px, var(--content-width)); }
-  .site-header { height: 72px; }
-  .main-nav { gap: 16px; margin-right: 0; }
+  .site-header { height: 72px; gap: 12px; }
+  .main-nav { gap: 14px; margin-right: 0; }
   .main-nav a { font-size: 11px; }
+  .header-actions { gap: 12px; }
+  .language-switch { gap: 6px; font-size: 9px; }
+  .case-topbar { margin-bottom: 3rem; }
   .header-index { display: none; }
   .hero { padding: 92px 0 66px; }
   .hero h1 { font-size: clamp(48px, 13vw, 76px); }
@@ -24,7 +27,8 @@
   .checkpoint-hero { padding: 72px 0 52px; }
 }
 @media (max-width: 390px) {
-  .main-nav { gap: 11px; }
+  .main-nav { gap: 9px; }
   .main-nav a { font-size: 10px; }
+  .language-switch { gap: 4px; font-size: 9px; }
   .hero-meta { gap: 16px; }
 }

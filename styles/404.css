@@ -146,6 +146,19 @@
 
 @media (max-width: 700px) {
 
+  .site-header {
+    height: 72px;
+    gap: 12px;
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+
+  .header-index {
+    display: none;
+  }
+
   .error-page {
     min-height: calc(100vh - 145px);
     padding-top: 22px;

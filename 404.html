@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,9 +8,14 @@
   <meta
     name="description"
     content="This page is still under development. Explore the portfolio of Ericleiton Mendes."
+    data-en="This page is still under development. Explore the portfolio of Ericleiton Mendes."
+    data-pt="Esta página ainda está em desenvolvimento. Explora o portefólio de Ericleiton Mendes."
   >
 
-  <title>404 — Still in Progress | Ericleiton Mendes</title>
+  <title
+    data-en="404 — Still in Progress | Ericleiton Mendes"
+    data-pt="404 — Ainda em Progresso | Ericleiton Mendes"
+  >404 — Still in Progress | Ericleiton Mendes</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,6 +29,8 @@
   <!-- Main styles -->
   <link rel="stylesheet" href="styles/main.css">
   <link rel="stylesheet" href="styles/404.css">
+
+  <script src="scripts/main.js" defer></script>
 
 </head>
 
@@ -40,9 +46,36 @@
         EM<span>.</span>
       </a>
 
-      <span class="header-index">
-        ERICLEITON (MENDES) GASPAR
-      </span>
+      <div class="header-actions">
+        <div
+          class="language-switch"
+          aria-label="Page language"
+          data-en-aria="Page language"
+          data-pt-aria="Idioma da página"
+        >
+          <button
+            type="button"
+            class="language-button active"
+            data-language="en"
+            aria-pressed="true"
+          >
+            EN
+          </button>
+          <span>/</span>
+          <button
+            type="button"
+            class="language-button"
+            data-language="pt"
+            aria-pressed="false"
+          >
+            PT
+          </button>
+        </div>
+
+        <span class="header-index">
+          ERICLEITON (MENDES) GASPAR
+        </span>
+      </div>
 
     </header>
 
@@ -52,29 +85,44 @@
     <main class="error-page">
 
       <div class="error-topline">
-        <span>ERROR / 404</span>
-        <span>PAGE NOT FOUND</span>
+        <span data-en="ERROR / 404" data-pt="ERRO / 404">ERROR / 404</span>
+        <span data-en="PAGE NOT FOUND" data-pt="PÁGINA NÃO ENCONTRADA">PAGE NOT FOUND</span>
       </div>
 
 
       <div class="error-content">
 
-        <p class="eyebrow">
+        <p
+          class="eyebrow"
+          data-en-html="<span class=&quot;status-dot&quot;></span> CURRENTLY UNDER DEVELOPMENT"
+          data-pt-html="<span class=&quot;status-dot&quot;></span> ATUALMENTE EM DESENVOLVIMENTO"
+        >
           <span class="status-dot"></span>
           CURRENTLY UNDER DEVELOPMENT
         </p>
 
-        <h1>
+        <h1
+          data-en-html="Not all things<br>are <span>ready yet.</span>"
+          data-pt-html="Nem tudo<br>está <span>pronto ainda.</span>"
+        >
           Not all things<br>
           are <span>ready yet.</span>
         </h1>
 
-        <p class="error-description">
+        <p
+          class="error-description"
+          data-en="Looks like you've reached a page that doesn't exist or hasn't made it into the picture just yet."
+          data-pt="Parece que chegaste a uma página que não existe ou que ainda não foi adicionada."
+        >
           Looks like you've reached a page that doesn't exist
           or hasn't made it into the picture just yet.
         </p>
 
-        <p class="error-description secondary">
+        <p
+          class="error-description secondary"
+          data-en="Some things take time. This space is still evolving, and there's more to come."
+          data-pt="Algumas coisas levam tempo. Este espaço continua em evolução e há mais a caminho."
+        >
           Some things take time. This space is still evolving,
           and there's more to come.
         </p>
@@ -82,12 +130,22 @@
 
         <div class="error-actions">
 
-          <a href="index.html" class="error-button primary">
+          <a
+            href="index.html"
+            class="error-button primary"
+            data-en-html="BACK TO HOMEPAGE <span>↗</span>"
+            data-pt-html="VOLTAR À PÁGINA INICIAL <span>↗</span>"
+          >
             BACK TO HOMEPAGE
             <span>↗</span>
           </a>
 
-          <a href="index.html#roadmap" class="error-button secondary">
+          <a
+            href="index.html#roadmap"
+            class="error-button secondary"
+            data-en-html="EXPLORE THE ROADMAP <span>↓</span>"
+            data-pt-html="EXPLORAR O PERCURSO <span>↓</span>"
+          >
             EXPLORE THE ROADMAP
             <span>↓</span>
           </a>
@@ -99,7 +157,7 @@
 
       <div class="error-bottom">
 
-        <span>ALWAYS IN PROGRESS.</span>
+        <span data-en="ALWAYS IN PROGRESS." data-pt="SEMPRE EM EVOLUÇÃO.">ALWAYS IN PROGRESS.</span>
 
         <span>© ERICLEITON MENDES</span>
 
@@ -112,9 +170,14 @@
 
     <footer class="site-footer">
 
-      <span>BUILT WITH INTENTION.</span>
+      <span data-en="BUILT WITH INTENTION." data-pt="CONSTRUÍDO COM INTENÇÃO.">BUILT WITH INTENTION.</span>
 
-      <a href="#top" class="back-top">
+      <a
+        href="#top"
+        class="back-top"
+        data-en="BACK TO TOP ↑"
+        data-pt="VOLTAR AO TOPO ↑"
+      >
         BACK TO TOP ↑
       </a>
 

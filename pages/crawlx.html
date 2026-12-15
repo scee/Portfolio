@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +7,8 @@
   <meta
     name="description"
     content="CrawlX — A web crawling system developed to explore concurrent execution and performance analysis."
+    data-en="CrawlX — A web crawling system developed to explore concurrent execution and performance analysis."
+    data-pt="CrawlX — Um sistema de web crawling desenvolvido para explorar execução concorrente e análise de desempenho."
   >
 
   <title>CrawlX — Ericleiton Mendes</title>
@@ -42,19 +43,42 @@
         class="wordmark"
         href="../index.html"
         aria-label="Ericleiton Mendes home"
+        data-en-aria="Ericleiton Mendes home"
+        data-pt-aria="Página inicial de Ericleiton Mendes"
       >
         EM<span>.</span>
       </a>
 
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="../index.html#roadmap">Roadmap</a>
-        <a href="../index.html#about">About</a>
-        <a href="mailto:cleytuc@gmail.com">
+      <nav
+        class="main-nav"
+        aria-label="Main navigation"
+        data-en-aria="Main navigation"
+        data-pt-aria="Navegação principal"
+      >
+        <a href="../index.html#roadmap" data-en="Roadmap" data-pt="Percurso">Roadmap</a>
+        <a href="../index.html#about" data-en="About" data-pt="Sobre">About</a>
+        <a
+          href="mailto:cleytuc@gmail.com"
+          data-en-html="Contact <span aria-hidden=&quot;true&quot;>↗</span>"
+          data-pt-html="Contacto <span aria-hidden=&quot;true&quot;>↗</span>"
+        >
           Contact <span aria-hidden="true">↗</span>
         </a>
       </nav>
 
-      <span class="header-index">PROJECT / 04</span>
+      <div class="header-actions">
+        <div
+          class="language-switch"
+          aria-label="Page language"
+          data-en-aria="Page language"
+          data-pt-aria="Idioma da página"
+        >
+          <button type="button" class="language-button active" data-language="en" aria-pressed="true">EN</button>
+          <span>/</span>
+          <button type="button" class="language-button" data-language="pt" aria-pressed="false">PT</button>
+        </div>
+        <span class="header-index" data-en="PROJECT / 04" data-pt="PROJETO / 04">PROJECT / 04</span>
+      </div>
 
     </header>
 
@@ -64,11 +88,11 @@
       <!-- PROJECT HERO -->
       <section class="case-hero section-wrap">
 
-        <a href="systems-engineering.html" class="back-link">
+        <a href="systems-engineering.html" class="back-link" data-en="← BACK TO SYSTEMS &amp; ENGINEERING" data-pt="← VOLTAR A SISTEMAS &amp; ENGENHARIA">
           ← BACK TO SYSTEMS & ENGINEERING
         </a>
 
-        <p class="eyebrow">
+        <p class="eyebrow" data-en="SYSTEMS &amp; ENGINEERING / PROJECT 01" data-pt="SISTEMAS &amp; ENGENHARIA / PROJETO 01">
           SYSTEMS & ENGINEERING / PROJECT 01
         </p>
 
@@ -76,7 +100,11 @@
           CrawlX<span class="heading-period">.</span>
         </h1>
 
-        <p class="case-subtitle">
+        <p
+          class="case-subtitle"
+          data-en="Exploring concurrency, web crawling and performance through the development of an automated crawling system."
+          data-pt="Explorar concorrência, web crawling e desempenho através do desenvolvimento de um sistema automatizado de recolha web."
+        >
           Exploring concurrency, web crawling and performance
           through the development of an automated crawling system.
         </p>
@@ -84,22 +112,22 @@
         <div class="case-meta">
 
           <div>
-            <span class="meta-label">PROJECT TYPE</span>
-            <span>Independent Technical Project</span>
+            <span class="meta-label" data-en="PROJECT TYPE" data-pt="TIPO DE PROJETO">PROJECT TYPE</span>
+            <span data-en="Independent Technical Project" data-pt="Projeto Técnico Independente">Independent Technical Project</span>
           </div>
 
           <div>
-            <span class="meta-label">ROLE</span>
-            <span>System Design & Development</span>
+            <span class="meta-label" data-en="ROLE" data-pt="PAPEL">ROLE</span>
+            <span data-en="System Design & Development" data-pt="Arquitetura & Desenvolvimento de Sistemas">System Design & Development</span>
           </div>
 
           <div>
-            <span class="meta-label">FOCUS</span>
-            <span>Web Crawling · Concurrency · Benchmarking</span>
+            <span class="meta-label" data-en="FOCUS" data-pt="FOCO">FOCUS</span>
+            <span data-en="Web Crawling · Concurrency · Benchmarking" data-pt="Web Crawling · Concorrência · Benchmarking">Web Crawling · Concurrency · Benchmarking</span>
           </div>
 
           <div>
-            <span class="meta-label">TECHNOLOGIES</span>
+            <span class="meta-label" data-en="TECHNOLOGIES" data-pt="TECNOLOGIAS">TECHNOLOGIES</span>
             <span>Python · SQLite · ThreadPoolExecutor · Pytest</span>
           </div>
 
@@ -112,31 +140,43 @@
       <section class="case-section section-wrap">
 
         <div class="case-section-heading">
-          <p class="eyebrow">01 / THE PROJECT</p>
-          <h2>Understanding what happens behind the scenes.</h2>
+          <p class="eyebrow" data-en="01 / THE PROJECT" data-pt="01 / O PROJETO">01 / THE PROJECT</p>
+          <h2 data-en="Understanding what happens behind the scenes." data-pt="Compreender o que acontece nos bastidores.">Understanding what happens behind the scenes.</h2>
         </div>
 
         <div class="case-text">
 
-          <p>
+          <p
+            data-en="CrawlX is a web crawling system developed to explore how websites can be automatically discovered, accessed, processed and stored."
+            data-pt="O CrawlX é um sistema de web crawling desenvolvido para explorar como websites podem ser descobertos, acedidos, processados e armazenados automaticamente."
+          >
             CrawlX is a web crawling system developed to explore
             how websites can be automatically discovered, accessed,
             processed and stored.
           </p>
 
-          <p>
+          <p
+            data-en="Beyond collecting web pages, the project focuses on understanding how different execution models affect the performance of a crawling system."
+            data-pt="Para além da recolha de páginas web, o projeto foca-se em compreender como diferentes modelos de execução afetam o desempenho de um sistema de crawling."
+          >
             Beyond collecting web pages, the project focuses on
             understanding how different execution models affect
             the performance of a crawling system.
           </p>
 
-          <p>
+          <p
+            data-en="The implementation explores sequential and concurrent execution, allowing both approaches to be evaluated under controlled conditions."
+            data-pt="A implementação explora execução sequencial e concorrente, permitindo avaliar ambas as abordagens em condições controladas."
+          >
             The implementation explores sequential and concurrent
             execution, allowing both approaches to be evaluated
             under controlled conditions.
           </p>
 
-          <p>
+          <p
+            data-en="The project also incorporates performance measurements and automated tests to make the implementation more reliable and the experiments reproducible."
+            data-pt="O projeto incorpora também medições de desempenho e testes automatizados para tornar a implementação mais fiável e as experiências reprodutíveis."
+          >
             The project also incorporates performance measurements
             and automated tests to make the implementation more
             reliable and the experiments reproducible.
@@ -151,8 +191,8 @@
       <section class="case-section section-wrap">
 
         <div class="case-section-heading">
-          <p class="eyebrow">02 / THE OBJECTIVES</p>
-          <h2>More than collecting pages.</h2>
+          <p class="eyebrow" data-en="02 / THE OBJECTIVES" data-pt="02 / OS OBJETIVOS">02 / THE OBJECTIVES</p>
+          <h2 data-en="More than collecting pages." data-pt="Mais do que recolher páginas.">More than collecting pages.</h2>
         </div>
 
         <div class="comparison-grid">
@@ -161,11 +201,15 @@
             <div class="comparison-heading">
               <div>
                 <span class="comparison-index">01</span>
-                <h3>Automated crawling</h3>
+                <h3 data-en="Automated crawling" data-pt="Crawling automatizado">Automated crawling</h3>
               </div>
             </div>
 
-            <p class="comparison-description">
+            <p
+              class="comparison-description"
+              data-en="Develop a system capable of discovering URLs, retrieving web pages, extracting relevant content and maintaining structured records."
+              data-pt="Desenvolver um sistema capaz de descobrir URLs, obter páginas web, extrair conteúdo relevante e manter registos estruturados."
+            >
               Develop a system capable of discovering URLs,
               retrieving web pages, extracting relevant content
               and maintaining structured records.
@@ -177,11 +221,15 @@
             <div class="comparison-heading">
               <div>
                 <span class="comparison-index">02</span>
-                <h3>Concurrent execution</h3>
+                <h3 data-en="Concurrent execution" data-pt="Execução concorrente">Concurrent execution</h3>
               </div>
             </div>
 
-            <p class="comparison-description">
+            <p
+              class="comparison-description"
+              data-en="Explore how multiple workers can process crawling tasks concurrently and how this approach compares with sequential execution."
+              data-pt="Explorar como vários workers podem processar tarefas de crawling em simultâneo e como esta abordagem se compara à execução sequencial."
+            >
               Explore how multiple workers can process crawling
               tasks concurrently and how this approach compares
               with sequential execution.
@@ -193,11 +241,15 @@
             <div class="comparison-heading">
               <div>
                 <span class="comparison-index">03</span>
-                <h3>Performance analysis</h3>
+                <h3 data-en="Performance analysis" data-pt="Análise de desempenho">Performance analysis</h3>
               </div>
             </div>
 
-            <p class="comparison-description">
+            <p
+              class="comparison-description"
+              data-en="Measure execution time, speedup, efficiency and throughput to understand the impact of different worker configurations."
+              data-pt="Medir tempo de execução, speedup, eficiência e throughput para compreender o impacto de diferentes configurações de workers."
+            >
               Measure execution time, speedup, efficiency and
               throughput to understand the impact of different
               worker configurations.
@@ -209,11 +261,15 @@
             <div class="comparison-heading">
               <div>
                 <span class="comparison-index">04</span>
-                <h3>Reliability & testing</h3>
+                <h3 data-en="Reliability & testing" data-pt="Fiabilidade & testes">Reliability & testing</h3>
               </div>
             </div>
 
-            <p class="comparison-description">
+            <p
+              class="comparison-description"
+              data-en="Implement automated tests and mechanisms for URL management, request handling, crawling permissions and persistent storage."
+              data-pt="Implementar testes automatizados e mecanismos para gestão de URLs, tratamento de pedidos, permissões de crawling e armazenamento persistente."
+            >
               Implement automated tests and mechanisms for
               URL management, request handling, crawling
               permissions and persistent storage.
@@ -229,10 +285,14 @@
       <section class="case-section section-wrap">
 
         <div class="case-section-heading">
-          <p class="eyebrow">03 / SYSTEM ARCHITECTURE</p>
-          <h2>How the system works.</h2>
+          <p class="eyebrow" data-en="03 / SYSTEM ARCHITECTURE" data-pt="03 / ARQUITETURA DO SISTEMA">03 / SYSTEM ARCHITECTURE</p>
+          <h2 data-en="How the system works." data-pt="Como o sistema funciona.">How the system works.</h2>
 
-          <p class="section-note">
+          <p
+            class="section-note"
+            data-en="A modular architecture separating crawling logic, execution strategies and data persistence."
+            data-pt="Uma arquitetura modular que separa a lógica de crawling, as estratégias de execução e a persistência de dados."
+          >
             A modular architecture separating crawling logic,
             execution strategies and data persistence.
           </p>
@@ -240,20 +300,29 @@
 
         <div class="case-text">
 
-          <p>
+          <p
+            data-en="CrawlX follows a modular architecture where the central crawling engine coordinates the main components of the system."
+            data-pt="O CrawlX segue uma arquitetura modular onde o motor central de crawling coordena os principais componentes do sistema."
+          >
             CrawlX follows a modular architecture where the
             central crawling engine coordinates the main
             components of the system.
           </p>
 
-          <p>
+          <p
+            data-en="The URL manager controls the crawling queue, the fetcher handles HTTP requests, the parser extracts page information and the storage layer maintains the collected data using SQLite."
+            data-pt="O gestor de URLs controla a fila de crawling, o fetcher trata os pedidos HTTP, o parser extrai a informação das páginas e a camada de armazenamento mantém os dados recolhidos através de SQLite."
+          >
             The URL manager controls the crawling queue,
             the fetcher handles HTTP requests, the parser
             extracts page information and the storage layer
             maintains the collected data using SQLite.
           </p>
 
-          <p>
+          <p
+            data-en="Execution strategies determine how crawling tasks are processed. The sequential implementation provides a baseline, while the threaded strategy distributes work across multiple workers."
+            data-pt="As estratégias de execução determinam como as tarefas de crawling são processadas. A implementação sequencial fornece uma referência base, enquanto a estratégia com threads distribui o trabalho por vários workers."
+          >
             Execution strategies determine how crawling tasks
             are processed. The sequential implementation
             provides a baseline, while the threaded strategy
@@ -266,13 +335,13 @@
         <div class="architecture-frame">
 
           <div class="architecture-placeholder">
-            <span class="eyebrow">ARCHITECTURE DIAGRAM</span>
+            <span class="eyebrow" data-en="ARCHITECTURE DIAGRAM" data-pt="DIAGRAMA DE ARQUITETURA">ARCHITECTURE DIAGRAM</span>
 
-            <p>
+            <p data-en="[ Architecture diagram goes here ]" data-pt="[ Diagrama de arquitetura em breve ]">
               [ Architecture diagram goes here ]
             </p>
 
-            <span class="meta-label">
+            <span class="meta-label" data-en="Suggested asset: ../media/crawlx_architecture.png" data-pt="Recurso sugerido: ../media/crawlx_architecture.png">
               Suggested asset: ../media/crawlx_architecture.png
             </span>
           </div>
@@ -286,30 +355,42 @@
       <section class="case-section section-wrap">
 
         <div class="case-section-heading">
-          <p class="eyebrow">04 / PERFORMANCE EXPERIMENTS</p>
-          <h2>Measuring the impact of concurrency.</h2>
+          <p class="eyebrow" data-en="04 / PERFORMANCE EXPERIMENTS" data-pt="04 / EXPERIÊNCIAS DE DESEMPENHO">04 / PERFORMANCE EXPERIMENTS</p>
+          <h2 data-en="Measuring the impact of concurrency." data-pt="Medir o impacto da concorrência.">Measuring the impact of concurrency.</h2>
         </div>
 
         <div class="case-text">
 
-          <p>
+          <p
+            data-en="One of the central goals of CrawlX is to evaluate how concurrent execution affects crawling performance."
+            data-pt="Um dos objetivos centrais do CrawlX é avaliar como a execução concorrente afeta o desempenho do crawling."
+          >
             One of the central goals of CrawlX is to evaluate
             how concurrent execution affects crawling performance.
           </p>
 
-          <p>
+          <p
+            data-en="To make the comparison meaningful, the benchmark runner uses a controlled local HTTP server with configurable response latency."
+            data-pt="Para tornar a comparação rigorosa, o executor de benchmarks utiliza um servidor HTTP local controlado com latência de resposta configurável."
+          >
             To make the comparison meaningful, the benchmark
             runner uses a controlled local HTTP server with
             configurable response latency.
           </p>
 
-          <p>
+          <p
+            data-en="Different worker configurations are tested across repeated executions. The execution order is randomized to reduce potential ordering bias."
+            data-pt="São testadas diferentes configurações de workers em execuções repetidas. A ordem de execução é aleatorizada para reduzir enviesamentos de ordenação."
+          >
             Different worker configurations are tested across
             repeated executions. The execution order is randomized
             to reduce potential ordering bias.
           </p>
 
-          <p>
+          <p
+            data-en="Results are aggregated using statistical measurements, including mean, median and standard deviation. Speedup, parallel efficiency and throughput are also calculated to compare the execution strategies."
+            data-pt="Os resultados são agregados através de medidas estatísticas, incluindo média, mediana e desvio padrão. São também calculados o speedup, a eficiência paralela e o throughput para comparar as estratégias de execução."
+          >
             Results are aggregated using statistical measurements,
             including mean, median and standard deviation.
             Speedup, parallel efficiency and throughput are
@@ -324,11 +405,15 @@
             <div class="comparison-heading">
               <div>
                 <span class="comparison-index">01</span>
-                <h3>Sequential baseline</h3>
+                <h3 data-en="Sequential baseline" data-pt="Referência sequencial">Sequential baseline</h3>
               </div>
             </div>
 
-            <p class="comparison-description">
+            <p
+              class="comparison-description"
+              data-en="Pages are processed one at a time, providing a reference point for performance comparisons."
+              data-pt="As páginas são processadas uma de cada vez, fornecendo um ponto de referência para comparações de desempenho."
+            >
               Pages are processed one at a time, providing
               a reference point for performance comparisons.
             </p>
@@ -338,11 +423,15 @@
             <div class="comparison-heading">
               <div>
                 <span class="comparison-index">02</span>
-                <h3>Threaded execution</h3>
+                <h3 data-en="Threaded execution" data-pt="Execução com threads">Threaded execution</h3>
               </div>
             </div>
 
-            <p class="comparison-description">
+            <p
+              class="comparison-description"
+              data-en="Multiple workers process pages concurrently using Python's ThreadPoolExecutor."
+              data-pt="Vários workers processam páginas em simultâneo utilizando ThreadPoolExecutor em Python."
+            >
               Multiple workers process pages concurrently
               using Python's ThreadPoolExecutor.
             </p>
@@ -358,11 +447,15 @@
 
         <div class="case-section-heading">
 
-          <p class="eyebrow">05 / VISUAL DOCUMENTATION</p>
+          <p class="eyebrow" data-en="05 / VISUAL DOCUMENTATION" data-pt="05 / DOCUMENTAÇÃO VISUAL">05 / VISUAL DOCUMENTATION</p>
 
-          <h2>Inside CrawlX.</h2>
+          <h2 data-en="Inside CrawlX." data-pt="Por dentro do CrawlX.">Inside CrawlX.</h2>
 
-          <p class="section-note">
+          <p
+            class="section-note"
+            data-en="Selected screenshots from the implementation, dashboard and performance experiments."
+            data-pt="Capturas de ecrã selecionadas da implementação, do painel e das experiências de desempenho."
+          >
             Selected screenshots from the implementation,
             dashboard and performance experiments.
           </p>
@@ -384,9 +477,12 @@
             </div>
 
             <figcaption>
-              <span class="eyebrow">01 / DASHBOARD</span>
-              <h3>System overview</h3>
-              <p>
+              <span class="eyebrow" data-en="01 / DASHBOARD" data-pt="01 / PAINEL">01 / DASHBOARD</span>
+              <h3 data-en="System overview" data-pt="Visão geral do sistema">System overview</h3>
+              <p
+                data-en="General view of crawling activity and collected information."
+                data-pt="Visão geral da atividade de crawling e da informação recolhida."
+              >
                 General view of crawling activity and
                 collected information.
               </p>
@@ -407,9 +503,12 @@
             </div>
 
             <figcaption>
-              <span class="eyebrow">02 / PERFORMANCE</span>
-              <h3>Benchmark analysis</h3>
-              <p>
+              <span class="eyebrow" data-en="02 / PERFORMANCE" data-pt="02 / DESEMPENHO">02 / PERFORMANCE</span>
+              <h3 data-en="Benchmark analysis" data-pt="Análise de benchmarks">Benchmark analysis</h3>
+              <p
+                data-en="Visualizing the performance of different execution configurations."
+                data-pt="Visualização do desempenho de diferentes configurações de execução."
+              >
                 Visualizing the performance of different
                 execution configurations.
               </p>
@@ -430,9 +529,12 @@
             </div>
 
             <figcaption>
-              <span class="eyebrow">03 / CRAWLING</span>
-              <h3>Live crawling</h3>
-              <p>
+              <span class="eyebrow" data-en="03 / CRAWLING" data-pt="03 / CRAWLING">03 / CRAWLING</span>
+              <h3 data-en="Live crawling" data-pt="Crawling em tempo real">Live crawling</h3>
+              <p
+                data-en="A closer look at the crawling process and its execution."
+                data-pt="Um olhar mais próximo sobre o processo de crawling e a sua execução."
+              >
                 A closer look at the crawling process
                 and its execution.
               </p>
@@ -453,9 +555,12 @@
             </div>
 
             <figcaption>
-              <span class="eyebrow">04 / RESULTS</span>
-              <h3>Experimental results</h3>
-              <p>
+              <span class="eyebrow" data-en="04 / RESULTS" data-pt="04 / RESULTADOS">04 / RESULTS</span>
+              <h3 data-en="Experimental results" data-pt="Resultados experimentais">Experimental results</h3>
+              <p
+                data-en="Benchmark results and collected performance measurements."
+                data-pt="Resultados dos benchmarks e medições de desempenho recolhidas."
+              >
                 Benchmark results and collected performance
                 measurements.
               </p>
@@ -471,14 +576,21 @@
       <!-- OUTCOME -->
       <section class="case-section outcome-section section-wrap">
 
-        <p class="eyebrow">06 / WHAT I EXPLORED</p>
+        <p class="eyebrow" data-en="06 / WHAT I EXPLORED" data-pt="06 / O QUE EXPLOREI">06 / WHAT I EXPLORED</p>
 
-        <h2>
+        <h2
+          data-en-html="From implementation <span>to experimentation.</span>"
+          data-pt-html="Da implementação <span>à experimentação.</span>"
+        >
           From implementation
           <span>to experimentation.</span>
         </h2>
 
-        <p class="outcome-description">
+        <p
+          class="outcome-description"
+          data-en="CrawlX provided an opportunity to work with the engineering challenges behind automated web crawling, particularly concurrency, resource coordination, data persistence and performance evaluation. Rather than focusing exclusively on whether the crawler works, the project also investigates how different execution approaches behave under controlled conditions."
+          data-pt="O CrawlX proporcionou uma oportunidade para trabalhar nos desafios de engenharia por trás do web crawling automatizado, em particular concorrência, coordenação de recursos, persistência de dados e avaliação de desempenho. Em vez de se focar apenas em fazer o crawler funcionar, o projeto investiga também como diferentes abordagens de execução se comportam em condições controladas."
+        >
           CrawlX provided an opportunity to work with the
           engineering challenges behind automated web crawling,
           particularly concurrency, resource coordination,
@@ -489,7 +601,11 @@
           under controlled conditions.
         </p>
 
-        <p class="outcome-note">
+        <p
+          class="outcome-note"
+          data-en="An independent technical project developed by Ericleiton Mendes."
+          data-pt="Um projeto técnico independente desenvolvido por Ericleiton Mendes."
+        >
           An independent technical project developed by
           Ericleiton Mendes.
         </p>
@@ -501,8 +617,8 @@
       <section class="case-links section-wrap">
 
         <div>
-          <p class="eyebrow">WANT TO TAKE A CLOSER LOOK?</p>
-          <h2>Explore the project.</h2>
+          <p class="eyebrow" data-en="WANT TO TAKE A CLOSER LOOK?" data-pt="QUERES VER MAIS DE PERTO?">WANT TO TAKE A CLOSER LOOK?</p>
+          <h2 data-en="Explore the project." data-pt="Explorar o projeto.">Explore the project.</h2>
         </div>
 
         <a
@@ -510,6 +626,8 @@
           target="_blank"
           rel="noopener noreferrer"
           class="about-button secondary"
+          data-en-html="View source on GitHub <span aria-hidden=&quot;true&quot;>↗</span>"
+          data-pt-html="Ver código no GitHub <span aria-hidden=&quot;true&quot;>↗</span>"
         >
           View source on GitHub
           <span aria-hidden="true">↗</span>
@@ -522,17 +640,28 @@
       <section class="next-project section-wrap">
 
         <div>
-          <p class="eyebrow">BACK TO THE JOURNEY</p>
-          <h2>
+          <p class="eyebrow" data-en="BACK TO THE JOURNEY" data-pt="VOLTAR AO PERCURSO">BACK TO THE JOURNEY</p>
+          <h2
+            data-en-html="Systems &amp; Engineering<span class=&quot;heading-period&quot;>.</span>"
+            data-pt-html="Sistemas &amp; Engenharia<span class=&quot;heading-period&quot;>.</span>"
+          >
             Systems & Engineering<span class="heading-period">.</span>
           </h2>
-          <p>
+          <p
+            data-en="Explore more of the engineering work and technical foundations behind the software."
+            data-pt="Explora mais do trabalho de engenharia e das bases técnicas por trás do software."
+          >
             Explore more of the engineering work and technical
             foundations behind the software.
           </p>
         </div>
 
-        <a href="systems-engineering.html" class="text-link">
+        <a
+          href="systems-engineering.html"
+          class="text-link"
+          data-en-html="Back to Systems &amp; Engineering <span aria-hidden=&quot;true&quot;>↗</span>"
+          data-pt-html="Voltar a Sistemas &amp; Engenharia <span aria-hidden=&quot;true&quot;>↗</span>"
+        >
           Back to Systems & Engineering
           <span aria-hidden="true">↗</span>
         </a>
@@ -549,9 +678,9 @@
         © <span data-year></span> ERICLEITON MENDES
       </span>
 
-      <span>BUILT WITH INTENTION.</span>
+      <span data-en="BUILT WITH INTENTION." data-pt="CONSTRUÍDO COM INTENÇÃO.">BUILT WITH INTENTION.</span>
 
-      <a href="#" class="back-top">
+      <a href="#" class="back-top" data-en="BACK TO TOP ↑" data-pt="VOLTAR AO TOPO ↑">
         BACK TO TOP ↑
       </a>
 

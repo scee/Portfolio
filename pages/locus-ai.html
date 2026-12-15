@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,6 +8,8 @@
     <meta
         name="description"
         content="LOCUS AI — A data-driven territorial intelligence project exploring data science, machine learning and geospatial analysis."
+        data-en="LOCUS AI — A data-driven territorial intelligence project exploring data science, machine learning and geospatial analysis."
+        data-pt="LOCUS AI — Um projeto de inteligência territorial orientado por dados que explora ciência de dados, machine learning e análise geoespacial."
     >
 
     <title>LOCUS AI — Ericleiton Mendes</title>
@@ -32,6 +33,8 @@
     <!-- Project styles -->
     <link rel="stylesheet" href="../styles/locus-ai.css">
 
+    <script src="../scripts/main.js" defer></script>
+
     <link rel="icon" type="image/svg+xml" href="../media/favicon.svg">
 </head>
 
@@ -45,15 +48,32 @@
 
     <section class="case-hero locus-hero">
 
-        <a href="data-intelligence.html" class="back-link">
-            ← BACK TO DATA &amp; INTELLIGENCE
-        </a>
+        <div class="case-topbar">
+            <a href="data-intelligence.html" class="back-link" data-en="← BACK TO DATA &amp; INTELLIGENCE" data-pt="← VOLTAR A DADOS &amp; INTELIGÊNCIA">
+                ← BACK TO DATA &amp; INTELLIGENCE
+            </a>
 
-        <p class="eyebrow">INDEPENDENT PROJECT / TERRITORIAL INTELLIGENCE</p>
+            <div
+                class="language-switch"
+                aria-label="Page language"
+                data-en-aria="Page language"
+                data-pt-aria="Idioma da página"
+            >
+                <button type="button" class="language-button active" data-language="en" aria-pressed="true">EN</button>
+                <span>/</span>
+                <button type="button" class="language-button" data-language="pt" aria-pressed="false">PT</button>
+            </div>
+        </div>
+
+        <p class="eyebrow" data-en="INDEPENDENT PROJECT / TERRITORIAL INTELLIGENCE" data-pt="PROJETO INDEPENDENTE / INTELIGÊNCIA TERRITORIAL">INDEPENDENT PROJECT / TERRITORIAL INTELLIGENCE</p>
 
         <h1>LOCUS <span>AI.</span></h1>
 
-        <p class="case-subtitle">
+        <p
+            class="case-subtitle"
+            data-en="Turning territorial data into meaningful insight through data science, machine learning and geospatial analysis."
+            data-pt="Transformar dados territoriais em conhecimento útil através da ciência de dados, machine learning e análise geoespacial."
+        >
             Turning territorial data into meaningful insight through
             data science, machine learning and geospatial analysis.
         </p>
@@ -61,22 +81,22 @@
         <div class="case-meta">
 
             <div>
-                <span class="meta-label">PROJECT TYPE</span>
-                <span>Applied Data Science</span>
+                <span class="meta-label" data-en="PROJECT TYPE" data-pt="TIPO DE PROJETO">PROJECT TYPE</span>
+                <span data-en="Applied Data Science" data-pt="Ciência de Dados Aplicada">Applied Data Science</span>
             </div>
 
             <div>
-                <span class="meta-label">PROJECT FOCUS</span>
-                <span>Territorial Intelligence</span>
+                <span class="meta-label" data-en="PROJECT FOCUS" data-pt="FOCO DO PROJETO">PROJECT FOCUS</span>
+                <span data-en="Territorial Intelligence" data-pt="Inteligência Territorial">Territorial Intelligence</span>
             </div>
 
             <div>
-                <span class="meta-label">APPLICATION</span>
-                <span>Interactive Data Platform</span>
+                <span class="meta-label" data-en="APPLICATION" data-pt="APLICAÇÃO">APPLICATION</span>
+                <span data-en="Interactive Data Platform" data-pt="Plataforma Interativa de Dados">Interactive Data Platform</span>
             </div>
 
             <div>
-                <span class="meta-label">TECHNOLOGIES</span>
+                <span class="meta-label" data-en="TECHNOLOGIES" data-pt="TECNOLOGIAS">TECHNOLOGIES</span>
                 <span>Python · Streamlit · Plotly</span>
             </div>
 
@@ -91,28 +111,37 @@
 
     <section class="case-section">
 
-        <p class="eyebrow">01 / PROJECT OVERVIEW</p>
+        <p class="eyebrow" data-en="01 / PROJECT OVERVIEW" data-pt="01 / VISÃO GERAL DO PROJETO">01 / PROJECT OVERVIEW</p>
 
         <div class="case-section-heading">
-            <h2>Understanding territories through data.</h2>
+            <h2 data-en="Understanding territories through data." data-pt="Compreender territórios através dos dados.">Understanding territories through data.</h2>
         </div>
 
         <div class="case-text">
 
-            <p>
+            <p
+                data-en="LOCUS AI is a data-driven territorial intelligence platform designed to support the monitoring, analysis and understanding of how territories evolve over time."
+                data-pt="O LOCUS AI é uma plataforma de inteligência territorial orientada por dados, concebida para apoiar a monitorização, análise e compreensão de como os territórios evoluem ao longo do tempo."
+            >
                 LOCUS AI is a data-driven territorial intelligence
                 platform designed to support the monitoring, analysis
                 and understanding of how territories evolve over time.
             </p>
 
-            <p>
+            <p
+                data-en="The project explores how different data sources and analytical approaches can be brought together to identify patterns, understand relationships between indicators and uncover meaningful territorial insights."
+                data-pt="O projeto explora como diferentes fontes de dados e abordagens analíticas podem ser combinadas para identificar padrões, compreender relações entre indicadores e revelar insights territoriais relevantes."
+            >
                 The project explores how different data sources and
                 analytical approaches can be brought together to
                 identify patterns, understand relationships between
                 indicators and uncover meaningful territorial insights.
             </p>
 
-            <p>
+            <p
+                data-en="Its central idea is to move beyond isolated datasets and individual indicators, creating a more connected perspective of territorial information."
+                data-pt="A sua ideia central é ir além de conjuntos de dados isolados e indicadores individuais, criando uma perspetiva mais integrada da informação territorial."
+            >
                 Its central idea is to move beyond isolated datasets
                 and individual indicators, creating a more connected
                 perspective of territorial information.
@@ -123,27 +152,36 @@
         <div class="locus-overview-grid">
 
             <article class="locus-overview-card">
-                <span class="card-index">01 / DATA</span>
-                <h3>Data foundations</h3>
-                <p>
+                <span class="card-index" data-en="01 / DATA" data-pt="01 / DADOS">01 / DATA</span>
+                <h3 data-en="Data foundations" data-pt="Fundações de dados">Data foundations</h3>
+                <p
+                    data-en="Organising and preparing territorial datasets to establish a consistent analytical foundation."
+                    data-pt="Organizar e preparar conjuntos de dados territoriais para estabelecer uma base analítica consistente."
+                >
                     Organising and preparing territorial datasets
                     to establish a consistent analytical foundation.
                 </p>
             </article>
 
             <article class="locus-overview-card">
-                <span class="card-index">02 / INTELLIGENCE</span>
-                <h3>Analytical insight</h3>
-                <p>
+                <span class="card-index" data-en="02 / INTELLIGENCE" data-pt="02 / INTELIGÊNCIA">02 / INTELLIGENCE</span>
+                <h3 data-en="Analytical insight" data-pt="Insight analítico">Analytical insight</h3>
+                <p
+                    data-en="Exploring statistical relationships, patterns and similarities between territories."
+                    data-pt="Explorar relações estatísticas, padrões e semelhanças entre territórios."
+                >
                     Exploring statistical relationships, patterns
                     and similarities between territories.
                 </p>
             </article>
 
             <article class="locus-overview-card">
-                <span class="card-index">03 / GEOSPATIAL</span>
-                <h3>Territorial context</h3>
-                <p>
+                <span class="card-index" data-en="03 / GEOSPATIAL" data-pt="03 / GEOESPACIAL">03 / GEOSPATIAL</span>
+                <h3 data-en="Territorial context" data-pt="Contexto territorial">Territorial context</h3>
+                <p
+                    data-en="Connecting indicators with their geographical context to support spatial interpretation."
+                    data-pt="Ligar indicadores ao respetivo contexto geográfico para apoiar a interpretação espacial."
+                >
                     Connecting indicators with their geographical
                     context to support spatial interpretation.
                 </p>
@@ -160,20 +198,26 @@
 
     <section class="case-section">
 
-        <p class="eyebrow">02 / PLATFORM PREVIEW</p>
+        <p class="eyebrow" data-en="02 / PLATFORM PREVIEW" data-pt="02 / ANTEVISÃO DA PLATAFORMA">02 / PLATFORM PREVIEW</p>
 
         <div class="case-section-heading">
-            <h2>One platform. Multiple perspectives.</h2>
+            <h2 data-en="One platform. Multiple perspectives." data-pt="Uma plataforma. Múltiplas perspetivas.">One platform. Multiple perspectives.</h2>
         </div>
 
         <div class="case-text">
-            <p>
+            <p
+                data-en="The first functional version explored an interactive dashboard approach, bringing together different analytical perspectives within a single application."
+                data-pt="A primeira versão funcional explorou uma abordagem de dashboard interativo, reunindo diferentes perspetivas analíticas numa única aplicação."
+            >
                 The first functional version explored an interactive
                 dashboard approach, bringing together different
                 analytical perspectives within a single application.
             </p>
 
-            <p>
+            <p
+                data-en="The platform is currently being reconsidered through a redesign process. The following spaces are reserved for screenshots of the next interface iteration."
+                data-pt="A plataforma está atualmente a ser repensada através de um processo de redesign. Os espaços seguintes estão reservados para capturas de ecrã da próxima iteração da interface."
+            >
                 The platform is currently being reconsidered through
                 a redesign process. The following spaces are reserved
                 for screenshots of the next interface iteration.
@@ -192,13 +236,13 @@
                 <div class="locus-frame-placeholder">
                     <span class="locus-frame-number">01</span>
                     <span class="locus-frame-icon">+</span>
-                    <span class="locus-frame-label">DASHBOARD</span>
-                    <span class="locus-frame-hint">SCREENSHOT PLACEHOLDER</span>
+                    <span class="locus-frame-label" data-en="DASHBOARD" data-pt="PAINEL">DASHBOARD</span>
+                    <span class="locus-frame-hint" data-en="SCREENSHOT PLACEHOLDER" data-pt="ESPAÇO PARA CAPTURA DE ECRÃ">SCREENSHOT PLACEHOLDER</span>
                 </div>
 
                 <figcaption>
-                    <span>01 / OVERVIEW</span>
-                    <strong>Territorial Dashboard</strong>
+                    <span data-en="01 / OVERVIEW" data-pt="01 / VISÃO GERAL">01 / OVERVIEW</span>
+                    <strong data-en="Territorial Dashboard" data-pt="Dashboard Territorial">Territorial Dashboard</strong>
                 </figcaption>
             </figure>
 
@@ -206,13 +250,13 @@
                 <div class="locus-frame-placeholder">
                     <span class="locus-frame-number">02</span>
                     <span class="locus-frame-icon">+</span>
-                    <span class="locus-frame-label">STATISTICAL ANALYSIS</span>
-                    <span class="locus-frame-hint">SCREENSHOT PLACEHOLDER</span>
+                    <span class="locus-frame-label" data-en="STATISTICAL ANALYSIS" data-pt="ANÁLISE ESTATÍSTICA">STATISTICAL ANALYSIS</span>
+                    <span class="locus-frame-hint" data-en="SCREENSHOT PLACEHOLDER" data-pt="ESPAÇO PARA CAPTURA DE ECRÃ">SCREENSHOT PLACEHOLDER</span>
                 </div>
 
                 <figcaption>
-                    <span>02 / ANALYSIS</span>
-                    <strong>Statistical Exploration</strong>
+                    <span data-en="02 / ANALYSIS" data-pt="02 / ANÁLISE">02 / ANALYSIS</span>
+                    <strong data-en="Statistical Exploration" data-pt="Exploração Estatística">Statistical Exploration</strong>
                 </figcaption>
             </figure>
 
@@ -221,12 +265,12 @@
                     <span class="locus-frame-number">03</span>
                     <span class="locus-frame-icon">+</span>
                     <span class="locus-frame-label">MACHINE LEARNING</span>
-                    <span class="locus-frame-hint">SCREENSHOT PLACEHOLDER</span>
+                    <span class="locus-frame-hint" data-en="SCREENSHOT PLACEHOLDER" data-pt="ESPAÇO PARA CAPTURA DE ECRÃ">SCREENSHOT PLACEHOLDER</span>
                 </div>
 
                 <figcaption>
-                    <span>03 / MODELLING</span>
-                    <strong>Clustering &amp; Patterns</strong>
+                    <span data-en="03 / MODELLING" data-pt="03 / MODELAÇÃO">03 / MODELLING</span>
+                    <strong data-en="Clustering &amp; Patterns" data-pt="Clustering &amp; Padrões">Clustering &amp; Patterns</strong>
                 </figcaption>
             </figure>
 
@@ -234,19 +278,23 @@
                 <div class="locus-frame-placeholder">
                     <span class="locus-frame-number">04</span>
                     <span class="locus-frame-icon">+</span>
-                    <span class="locus-frame-label">GEOSPATIAL ANALYSIS</span>
-                    <span class="locus-frame-hint">SCREENSHOT PLACEHOLDER</span>
+                    <span class="locus-frame-label" data-en="GEOSPATIAL ANALYSIS" data-pt="ANÁLISE GEOESPACIAL">GEOSPATIAL ANALYSIS</span>
+                    <span class="locus-frame-hint" data-en="SCREENSHOT PLACEHOLDER" data-pt="ESPAÇO PARA CAPTURA DE ECRÃ">SCREENSHOT PLACEHOLDER</span>
                 </div>
 
                 <figcaption>
-                    <span>04 / GEOGRAPHY</span>
-                    <strong>Territorial Perspective</strong>
+                    <span data-en="04 / GEOGRAPHY" data-pt="04 / GEOGRAFIA">04 / GEOGRAPHY</span>
+                    <strong data-en="Territorial Perspective" data-pt="Perspetiva Territorial">Territorial Perspective</strong>
                 </figcaption>
             </figure>
 
         </div>
 
-        <p class="section-note locus-gallery-note">
+        <p
+            class="section-note locus-gallery-note"
+            data-en="Visual documentation will be updated after the platform redesign."
+            data-pt="A documentação visual será atualizada após o redesign da plataforma."
+        >
             Visual documentation will be updated after the platform redesign.
         </p>
 
@@ -259,27 +307,36 @@
 
     <section class="case-section">
 
-        <p class="eyebrow">03 / DATA FOUNDATION</p>
+        <p class="eyebrow" data-en="03 / DATA FOUNDATION" data-pt="03 / BASE DE DADOS">03 / DATA FOUNDATION</p>
 
         <div class="case-section-heading">
-            <h2>Intelligence starts with reliable data.</h2>
+            <h2 data-en="Intelligence starts with reliable data." data-pt="A inteligência começa com dados fiáveis.">Intelligence starts with reliable data.</h2>
         </div>
 
         <div class="case-text">
 
-            <p>
+            <p
+                data-en="A territorial intelligence platform depends on the quality, consistency and organisation of its underlying information."
+                data-pt="Uma plataforma de inteligência territorial depende da qualidade, consistência e organização da informação subjacente."
+            >
                 A territorial intelligence platform depends on the
                 quality, consistency and organisation of its underlying
                 information.
             </p>
 
-            <p>
+            <p
+                data-en="LOCUS explores the integration of territorial indicators from different sources, including datasets associated with E-REDES and PORDATA."
+                data-pt="O LOCUS explora a integração de indicadores territoriais de diferentes fontes, incluindo conjuntos de dados associados à E-REDES e à PORDATA."
+            >
                 LOCUS explores the integration of territorial indicators
                 from different sources, including datasets associated
                 with E-REDES and PORDATA.
             </p>
 
-            <p>
+            <p
+                data-en="Data preparation is treated as a distinct part of the analytical workflow, rather than a responsibility of the user interface. This separation helps keep data processing independent from the application itself."
+                data-pt="A preparação de dados é tratada como uma parte distinta do fluxo analítico, e não como responsabilidade da interface de utilizador. Esta separação ajuda a manter o processamento de dados independente da aplicação em si."
+            >
                 Data preparation is treated as a distinct part of the
                 analytical workflow, rather than a responsibility of
                 the user interface. This separation helps keep data
@@ -292,29 +349,33 @@
 
             <div class="locus-data-node">
                 <span class="locus-node-index">01</span>
-                <h3>Data sources</h3>
-                <p>Territorial datasets and indicators</p>
+                <h3 data-en="Data sources" data-pt="Fontes de dados">Data sources</h3>
+                <p data-en="Territorial datasets and indicators" data-pt="Datasets e indicadores territoriais">Territorial datasets and indicators</p>
             </div>
 
             <div class="locus-data-arrow">→</div>
 
             <div class="locus-data-node">
                 <span class="locus-node-index">02</span>
-                <h3>Preparation</h3>
-                <p>Cleaning, organisation and transformation</p>
+                <h3 data-en="Preparation" data-pt="Preparação">Preparation</h3>
+                <p data-en="Cleaning, organisation and transformation" data-pt="Limpeza, organização e transformação">Cleaning, organisation and transformation</p>
             </div>
 
             <div class="locus-data-arrow">→</div>
 
             <div class="locus-data-node">
                 <span class="locus-node-index">03</span>
-                <h3>Analysis</h3>
-                <p>Structured data for analytical workflows</p>
+                <h3 data-en="Analysis" data-pt="Análise">Analysis</h3>
+                <p data-en="Structured data for analytical workflows" data-pt="Dados estruturados para fluxos analíticos">Structured data for analytical workflows</p>
             </div>
 
         </div>
 
-        <p class="section-note">
+        <p
+            class="section-note"
+            data-en="Conceptual representation of the data workflow."
+            data-pt="Representação conceptual do fluxo de dados."
+        >
             Conceptual representation of the data workflow.
         </p>
 
@@ -327,15 +388,18 @@
 
     <section class="case-section">
 
-        <p class="eyebrow">04 / DATA INTELLIGENCE</p>
+        <p class="eyebrow" data-en="04 / DATA INTELLIGENCE" data-pt="04 / INTELIGÊNCIA DE DADOS">04 / DATA INTELLIGENCE</p>
 
         <div class="case-section-heading">
-            <h2>Finding relationships beyond individual indicators.</h2>
+            <h2 data-en="Finding relationships beyond individual indicators." data-pt="Encontrar relações além dos indicadores isolados.">Finding relationships beyond individual indicators.</h2>
         </div>
 
         <div class="case-text">
 
-            <p>
+            <p
+                data-en="The analytical dimension of LOCUS focuses on exploring territorial indicators from multiple perspectives. Instead of treating each variable independently, the platform aims to make relationships and patterns easier to investigate."
+                data-pt="A dimensão analítica do LOCUS foca-se em explorar indicadores territoriais a partir de múltiplas perspetivas. Em vez de tratar cada variável isoladamente, a plataforma procura tornar as relações e padrões mais fáceis de investigar."
+            >
                 The analytical dimension of LOCUS focuses on exploring
                 territorial indicators from multiple perspectives.
                 Instead of treating each variable independently, the
@@ -343,7 +407,10 @@
                 to investigate.
             </p>
 
-            <p>
+            <p
+                data-en="Statistical exploration provides the foundation for understanding distributions, comparing indicators and investigating potential correlations."
+                data-pt="A exploração estatística fornece a base para compreender distribuições, comparar indicadores e investigar potenciais correlações."
+            >
                 Statistical exploration provides the foundation for
                 understanding distributions, comparing indicators
                 and investigating potential correlations.
@@ -355,8 +422,11 @@
 
             <article class="locus-capability">
                 <span class="card-index">01</span>
-                <h3>Descriptive analysis</h3>
-                <p>
+                <h3 data-en="Descriptive analysis" data-pt="Análise descritiva">Descriptive analysis</h3>
+                <p
+                    data-en="Understanding distributions, central tendencies and variation across territorial indicators."
+                    data-pt="Compreender distribuições, tendências centrais e variação entre indicadores territoriais."
+                >
                     Understanding distributions, central tendencies
                     and variation across territorial indicators.
                 </p>
@@ -364,8 +434,11 @@
 
             <article class="locus-capability">
                 <span class="card-index">02</span>
-                <h3>Correlation analysis</h3>
-                <p>
+                <h3 data-en="Correlation analysis" data-pt="Análise de correlação">Correlation analysis</h3>
+                <p
+                    data-en="Exploring relationships between variables and identifying patterns worth investigating."
+                    data-pt="Explorar relações entre variáveis e identificar padrões que merecem investigação."
+                >
                     Exploring relationships between variables and
                     identifying patterns worth investigating.
                 </p>
@@ -373,8 +446,11 @@
 
             <article class="locus-capability">
                 <span class="card-index">03</span>
-                <h3>Comparative analysis</h3>
-                <p>
+                <h3 data-en="Comparative analysis" data-pt="Análise comparativa">Comparative analysis</h3>
+                <p
+                    data-en="Examining differences and similarities between territories through selected indicators."
+                    data-pt="Examinar diferenças e semelhanças entre territórios através de indicadores selecionados."
+                >
                     Examining differences and similarities between
                     territories through selected indicators.
                 </p>
@@ -394,18 +470,24 @@
         <p class="eyebrow">05 / MACHINE LEARNING</p>
 
         <div class="case-section-heading">
-            <h2>Discovering territorial patterns.</h2>
+            <h2 data-en="Discovering territorial patterns." data-pt="Descobrir padrões territoriais.">Discovering territorial patterns.</h2>
         </div>
 
         <div class="case-text">
 
-            <p>
+            <p
+                data-en="Machine learning introduces another perspective: identifying patterns that may not be immediately visible through individual indicators."
+                data-pt="O machine learning introduz outra perspetiva: identificar padrões que podem não ser imediatamente visíveis através de indicadores individuais."
+            >
                 Machine learning introduces another perspective:
                 identifying patterns that may not be immediately
                 visible through individual indicators.
             </p>
 
-            <p>
+            <p
+                data-en="Clustering is one of the analytical directions explored in LOCUS. By grouping territories according to selected characteristics, the project investigates how data-driven methods can reveal similarities and differences between geographical areas."
+                data-pt="O clustering é uma das direções analíticas exploradas no LOCUS. Ao agrupar territórios de acordo com características selecionadas, o projeto investiga como métodos orientados por dados podem revelar semelhanças e diferenças entre áreas geográficas."
+            >
                 Clustering is one of the analytical directions
                 explored in LOCUS. By grouping territories according
                 to selected characteristics, the project investigates
@@ -413,7 +495,10 @@
                 and differences between geographical areas.
             </p>
 
-            <p>
+            <p
+                data-en="The broader objective is to make these analytical approaches accessible through an interactive environment, while preserving the distinction between exploratory results and validated conclusions."
+                data-pt="O objetivo mais amplo é tornar estas abordagens analíticas acessíveis através de um ambiente interativo, preservando a distinção entre resultados exploratórios e conclusões validadas."
+            >
                 The broader objective is to make these analytical
                 approaches accessible through an interactive
                 environment, while preserving the distinction
@@ -425,7 +510,7 @@
         <div class="locus-ml-panel">
 
             <div class="locus-ml-header">
-                <span>ANALYTICAL APPROACH</span>
+                <span data-en="ANALYTICAL APPROACH" data-pt="ABORDAGEM ANALÍTICA">ANALYTICAL APPROACH</span>
                 <span class="locus-ml-indicator"></span>
             </div>
 
@@ -434,30 +519,34 @@
                 <div class="locus-ml-step">
                     <span>01</span>
                     <div>
-                        <strong>Feature selection</strong>
-                        <p>Selecting relevant territorial indicators.</p>
+                        <strong data-en="Feature selection" data-pt="Seleção de features">Feature selection</strong>
+                        <p data-en="Selecting relevant territorial indicators." data-pt="Seleção de indicadores territoriais relevantes.">Selecting relevant territorial indicators.</p>
                     </div>
                 </div>
 
                 <div class="locus-ml-step">
                     <span>02</span>
                     <div>
-                        <strong>Pattern discovery</strong>
-                        <p>Exploring similarities through clustering methods.</p>
+                        <strong data-en="Pattern discovery" data-pt="Descoberta de padrões">Pattern discovery</strong>
+                        <p data-en="Exploring similarities through clustering methods." data-pt="Exploração de semelhanças através de métodos de clustering.">Exploring similarities through clustering methods.</p>
                     </div>
                 </div>
 
                 <div class="locus-ml-step">
                     <span>03</span>
                     <div>
-                        <strong>Interpretation</strong>
-                        <p>Examining the characteristics of identified groups.</p>
+                        <strong data-en="Interpretation" data-pt="Interpretação">Interpretation</strong>
+                        <p data-en="Examining the characteristics of identified groups." data-pt="Análise das características dos grupos identificados.">Examining the characteristics of identified groups.</p>
                     </div>
                 </div>
 
             </div>
 
-            <p class="locus-ml-footnote">
+            <p
+                class="locus-ml-footnote"
+                data-en="Conceptual analytical workflow — not a representation of validated model results."
+                data-pt="Fluxo analítico conceptual — não representa resultados validados de um modelo."
+            >
                 Conceptual analytical workflow — not a representation
                 of validated model results.
             </p>
@@ -473,27 +562,36 @@
 
     <section class="case-section">
 
-        <p class="eyebrow">06 / GEOSPATIAL INTELLIGENCE</p>
+        <p class="eyebrow" data-en="06 / GEOSPATIAL INTELLIGENCE" data-pt="06 / INTELIGÊNCIA GEOESPACIAL">06 / GEOSPATIAL INTELLIGENCE</p>
 
         <div class="case-section-heading">
-            <h2>Data has a place. Context matters.</h2>
+            <h2 data-en="Data has a place. Context matters." data-pt="Os dados têm um lugar. O contexto importa.">Data has a place. Context matters.</h2>
         </div>
 
         <div class="case-text">
 
-            <p>
+            <p
+                data-en="Territorial indicators become more meaningful when interpreted in their geographical context."
+                data-pt="Os indicadores territoriais tornam-se mais significativos quando interpretados no seu contexto geográfico."
+            >
                 Territorial indicators become more meaningful when
                 interpreted in their geographical context.
             </p>
 
-            <p>
+            <p
+                data-en="The geospatial dimension of LOCUS explores the relationship between analytical information and the territories it describes, supporting a more spatially aware understanding of territorial data."
+                data-pt="A dimensão geoespacial do LOCUS explora a relação entre a informação analítica e os territórios que descreve, apoiando uma compreensão espacialmente mais informada dos dados territoriais."
+            >
                 The geospatial dimension of LOCUS explores the
                 relationship between analytical information and
                 the territories it describes, supporting a more
                 spatially aware understanding of territorial data.
             </p>
 
-            <p>
+            <p
+                data-en="This perspective is intended to complement statistical and machine learning analysis, rather than exist as an isolated visual component."
+                data-pt="Esta perspetiva pretende complementar a análise estatística e de machine learning, em vez de existir como um componente visual isolado."
+            >
                 This perspective is intended to complement statistical
                 and machine learning analysis, rather than exist as
                 an isolated visual component.
@@ -506,15 +604,25 @@
             <div class="locus-geo-grid-pattern"></div>
 
             <div class="locus-geo-content">
-                <span>GEOSPATIAL PERSPECTIVE</span>
-                <h3>From indicators<br>to territories.</h3>
-                <p>
+                <span data-en="GEOSPATIAL PERSPECTIVE" data-pt="PERSPETIVA GEOESPACIAL">GEOSPATIAL PERSPECTIVE</span>
+                <h3
+                    data-en-html="From indicators<br>to territories."
+                    data-pt-html="Dos indicadores<br>aos territórios."
+                >From indicators<br>to territories.</h3>
+                <p
+                    data-en="Connecting quantitative information with geographical context."
+                    data-pt="Ligar informação quantitativa ao contexto geográfico."
+                >
                     Connecting quantitative information with
                     geographical context.
                 </p>
             </div>
 
-            <div class="locus-geo-coordinates">
+            <div
+                class="locus-geo-coordinates"
+                data-en-html="SPATIAL CONTEXT<br>TERRITORIAL DATA<br>GEOGRAPHICAL INSIGHT"
+                data-pt-html="CONTEXTO ESPACIAL<br>DADOS TERRITORIAIS<br>INSIGHT GEOGRÁFICO"
+            >
                 SPATIAL CONTEXT<br>
                 TERRITORIAL DATA<br>
                 GEOGRAPHICAL INSIGHT
@@ -531,28 +639,37 @@
 
     <section class="case-section">
 
-        <p class="eyebrow">07 / APPLICATION ARCHITECTURE</p>
+        <p class="eyebrow" data-en="07 / APPLICATION ARCHITECTURE" data-pt="07 / ARQUITETURA DA APLICAÇÃO">07 / APPLICATION ARCHITECTURE</p>
 
         <div class="case-section-heading">
-            <h2>Separating the interface from the intelligence.</h2>
+            <h2 data-en="Separating the interface from the intelligence." data-pt="Separar a interface da inteligência.">Separating the interface from the intelligence.</h2>
         </div>
 
         <div class="case-text">
 
-            <p>
+            <p
+                data-en="The first application version was developed using Streamlit, with Python handling the analytical workflows and Plotly supporting interactive data visualisation."
+                data-pt="A primeira versão da aplicação foi desenvolvida em Streamlit, com Python a gerir os fluxos analíticos e Plotly a suportar a visualização interativa de dados."
+            >
                 The first application version was developed using
                 Streamlit, with Python handling the analytical
                 workflows and Plotly supporting interactive
                 data visualisation.
             </p>
 
-            <p>
+            <p
+                data-en="One of the architectural principles guiding the project is the separation between data preparation, analytical processing and presentation."
+                data-pt="Um dos princípios arquiteturais que orienta o projeto é a separação entre preparação de dados, processamento analítico e apresentação."
+            >
                 One of the architectural principles guiding the
                 project is the separation between data preparation,
                 analytical processing and presentation.
             </p>
 
-            <p>
+            <p
+                data-en="This separation is important for keeping the application maintainable as the project grows and its analytical requirements evolve."
+                data-pt="Esta separação é importante para manter a aplicação sustentável à medida que o projeto cresce e os seus requisitos analíticos evoluem."
+            >
                 This separation is important for keeping the
                 application maintainable as the project grows
                 and its analytical requirements evolve.
@@ -566,9 +683,9 @@
                 <span class="locus-layer-index">01</span>
 
                 <div>
-                    <span class="locus-layer-label">PRESENTATION</span>
-                    <h3>Interactive application</h3>
-                    <p>Dashboard, navigation and visual exploration.</p>
+                    <span class="locus-layer-label" data-en="PRESENTATION" data-pt="APRESENTAÇÃO">PRESENTATION</span>
+                    <h3 data-en="Interactive application" data-pt="Aplicação interativa">Interactive application</h3>
+                    <p data-en="Dashboard, navigation and visual exploration." data-pt="Painel, navegação e exploração visual.">Dashboard, navigation and visual exploration.</p>
                 </div>
 
                 <span class="locus-layer-tech">STREAMLIT</span>
@@ -580,9 +697,9 @@
                 <span class="locus-layer-index">02</span>
 
                 <div>
-                    <span class="locus-layer-label">ANALYTICS</span>
-                    <h3>Data intelligence</h3>
-                    <p>Statistical analysis and machine learning workflows.</p>
+                    <span class="locus-layer-label" data-en="ANALYTICS" data-pt="ANALÍTICA">ANALYTICS</span>
+                    <h3 data-en="Data intelligence" data-pt="Inteligência de dados">Data intelligence</h3>
+                    <p data-en="Statistical analysis and machine learning workflows." data-pt="Análise estatística e fluxos de machine learning.">Statistical analysis and machine learning workflows.</p>
                 </div>
 
                 <span class="locus-layer-tech">PYTHON</span>
@@ -594,17 +711,21 @@
                 <span class="locus-layer-index">03</span>
 
                 <div>
-                    <span class="locus-layer-label">DATA FOUNDATION</span>
-                    <h3>Prepared datasets</h3>
-                    <p>Data collection, preparation and organisation.</p>
+                    <span class="locus-layer-label" data-en="DATA FOUNDATION" data-pt="BASE DE DADOS">DATA FOUNDATION</span>
+                    <h3 data-en="Prepared datasets" data-pt="Datasets preparados">Prepared datasets</h3>
+                    <p data-en="Data collection, preparation and organisation." data-pt="Recolha, preparação e organização de dados.">Data collection, preparation and organisation.</p>
                 </div>
 
-                <span class="locus-layer-tech">DATA PIPELINE</span>
+                <span class="locus-layer-tech" data-en="DATA PIPELINE" data-pt="PIPELINE DE DADOS">DATA PIPELINE</span>
             </div>
 
         </div>
 
-        <p class="section-note">
+        <p
+            class="section-note"
+            data-en="High-level representation of the intended separation of responsibilities."
+            data-pt="Representação de alto nível da separação de responsabilidades pretendida."
+        >
             High-level representation of the intended separation of responsibilities.
         </p>
 
@@ -617,22 +738,28 @@
 
     <section class="case-section">
 
-        <p class="eyebrow">08 / DEVELOPMENT JOURNEY</p>
+        <p class="eyebrow" data-en="08 / DEVELOPMENT JOURNEY" data-pt="08 / PERCURSO DE DESENVOLVIMENTO">08 / DEVELOPMENT JOURNEY</p>
 
         <div class="case-section-heading">
-            <h2>Building. Evaluating. Rethinking.</h2>
+            <h2 data-en="Building. Evaluating. Rethinking." data-pt="Construir. Avaliar. Repensar.">Building. Evaluating. Rethinking.</h2>
         </div>
 
         <div class="case-text">
 
-            <p>
+            <p
+                data-en="LOCUS began with a functional first version, focused on exploring the platform's main analytical directions and establishing an initial application structure."
+                data-pt="O LOCUS começou com uma primeira versão funcional, focada em explorar as principais direções analíticas da plataforma e estabelecer uma estrutura inicial da aplicação."
+            >
                 LOCUS began with a functional first version,
                 focused on exploring the platform's main analytical
                 directions and establishing an initial application
                 structure.
             </p>
 
-            <p>
+            <p
+                data-en="That first iteration was an important step, but functionality alone does not define a successful analytical product. The experience also needs to communicate information clearly, support intuitive exploration and provide a coherent user journey."
+                data-pt="Essa primeira iteração foi um passo importante, mas a funcionalidade por si só não define um produto analítico bem-sucedido. A experiência também precisa de comunicar informação com clareza, apoiar a exploração intuitiva e oferecer uma jornada coerente ao utilizador."
+            >
                 That first iteration was an important step, but
                 functionality alone does not define a successful
                 analytical product. The experience also needs to
@@ -640,7 +767,10 @@
                 exploration and provide a coherent user journey.
             </p>
 
-            <p>
+            <p
+                data-en="The project is now moving towards a redesign, with the intention of reassessing the interface, improving the overall experience and refining how its analytical capabilities are presented."
+                data-pt="O projeto avança agora para um redesign, com a intenção de reavaliar a interface, melhorar a experiência geral e refinar a forma como as suas capacidades analíticas são apresentadas."
+            >
                 The project is now moving towards a redesign,
                 with the intention of reassessing the interface,
                 improving the overall experience and refining
@@ -655,9 +785,12 @@
                 <span class="locus-journey-index">01</span>
 
                 <div>
-                    <span class="locus-journey-status">FIRST ITERATION</span>
-                    <h3>Functional foundation</h3>
-                    <p>
+                    <span class="locus-journey-status" data-en="FIRST ITERATION" data-pt="PRIMEIRA ITERAÇÃO">FIRST ITERATION</span>
+                    <h3 data-en="Functional foundation" data-pt="Base funcional">Functional foundation</h3>
+                    <p
+                        data-en="Establishing the initial application structure and exploring the core analytical areas."
+                        data-pt="Estabelecer a estrutura inicial da aplicação e explorar as principais áreas analíticas."
+                    >
                         Establishing the initial application structure
                         and exploring the core analytical areas.
                     </p>
@@ -668,9 +801,12 @@
                 <span class="locus-journey-index">02</span>
 
                 <div>
-                    <span class="locus-journey-status">CURRENT DIRECTION</span>
-                    <h3>Redesign &amp; refinement</h3>
-                    <p>
+                    <span class="locus-journey-status" data-en="CURRENT DIRECTION" data-pt="DIREÇÃO ATUAL">CURRENT DIRECTION</span>
+                    <h3 data-en="Redesign &amp; refinement" data-pt="Redesign &amp; refinamento">Redesign &amp; refinement</h3>
+                    <p
+                        data-en="Reconsidering the interface, information hierarchy and overall user experience."
+                        data-pt="Reavaliar a interface, a hierarquia de informação e a experiência geral do utilizador."
+                    >
                         Reconsidering the interface, information
                         hierarchy and overall user experience.
                     </p>
@@ -681,9 +817,12 @@
                 <span class="locus-journey-index">03</span>
 
                 <div>
-                    <span class="locus-journey-status">ONGOING DEVELOPMENT</span>
-                    <h3>Further development</h3>
-                    <p>
+                    <span class="locus-journey-status" data-en="ONGOING DEVELOPMENT" data-pt="DESENVOLVIMENTO CONTÍNUO">ONGOING DEVELOPMENT</span>
+                    <h3 data-en="Further development" data-pt="Evolução contínua">Further development</h3>
+                    <p
+                        data-en="Refining the analytical experience and evolving the platform as the project progresses."
+                        data-pt="Refinar a experiência analítica e fazer evoluir a plataforma à medida que o projeto avança."
+                    >
                         Refining the analytical experience and
                         evolving the platform as the project progresses.
                     </p>
@@ -701,14 +840,17 @@
 
     <section class="case-section locus-final-section">
 
-        <p class="eyebrow">PROJECT DETAILS</p>
+        <p class="eyebrow" data-en="PROJECT DETAILS" data-pt="DETALHES DO PROJETO">PROJECT DETAILS</p>
 
         <div class="locus-final-content">
 
             <div>
-                <h2>Making territorial data more meaningful.</h2>
+                <h2 data-en="Making territorial data more meaningful." data-pt="Tornar os dados territoriais mais significativos.">Making territorial data more meaningful.</h2>
 
-                <p>
+                <p
+                    data-en="LOCUS AI is an ongoing exploration of how data science, machine learning and geospatial analysis can contribute to a deeper understanding of territorial evolution."
+                    data-pt="O LOCUS AI é uma exploração contínua de como a ciência de dados, o machine learning e a análise geoespacial podem contribuir para uma compreensão mais profunda da evolução territorial."
+                >
                     LOCUS AI is an ongoing exploration of how
                     data science, machine learning and geospatial
                     analysis can contribute to a deeper understanding
@@ -723,6 +865,8 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="project-cta"
+                    data-en="VIEW SOURCE CODE ↗"
+                    data-pt="VER CÓDIGO-FONTE ↗"
                 >
                     VIEW SOURCE CODE ↗
                 </a>
@@ -740,11 +884,11 @@
 
     <section class="locus-footer">
 
-        <a href="data-intelligence.html" class="back-link">
+        <a href="data-intelligence.html" class="back-link" data-en="← BACK TO DATA &amp; INTELLIGENCE" data-pt="← VOLTAR A DADOS &amp; INTELIGÊNCIA">
             ← BACK TO DATA &amp; INTELLIGENCE
         </a>
 
-        <a href="../index.html" class="back-link">
+        <a href="../index.html" class="back-link" data-en="BACK TO PORTFOLIO ↑" data-pt="VOLTAR AO PORTEFÓLIO ↑">
             BACK TO PORTFOLIO ↑
         </a>
 
